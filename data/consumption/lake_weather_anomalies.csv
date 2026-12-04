@@ -1,652 +1,655 @@
 lake_slug,lake_name,weather_date,anomaly_score,is_anomaly
-high_rock_lake,High Rock Lake,2026-05-02,0.4530754719569356,False
-high_rock_lake,High Rock Lake,2026-05-03,0.42914744062358046,False
-high_rock_lake,High Rock Lake,2026-05-04,0.49771276401363995,False
-high_rock_lake,High Rock Lake,2026-05-05,0.4924862021168519,False
-high_rock_lake,High Rock Lake,2026-05-06,0.4549488444760779,False
-high_rock_lake,High Rock Lake,2026-05-07,0.7190222912301255,True
-high_rock_lake,High Rock Lake,2026-05-08,0.45931386226405607,False
-high_rock_lake,High Rock Lake,2026-05-09,0.42454594892486913,False
-high_rock_lake,High Rock Lake,2026-05-10,0.4785115343650876,False
-high_rock_lake,High Rock Lake,2026-05-11,0.4425206278932627,False
-high_rock_lake,High Rock Lake,2026-05-12,0.42007357729845884,False
-high_rock_lake,High Rock Lake,2026-05-13,0.4916109097659585,False
-high_rock_lake,High Rock Lake,2026-05-14,0.4726696781665845,False
-high_rock_lake,High Rock Lake,2026-05-15,0.45145725371143247,False
-high_rock_lake,High Rock Lake,2026-05-16,0.4950333493953083,False
-high_rock_lake,High Rock Lake,2026-05-17,0.41054017144365684,False
-high_rock_lake,High Rock Lake,2026-05-18,0.38812730123268346,False
-high_rock_lake,High Rock Lake,2026-05-19,0.3794281632640962,False
-high_rock_lake,High Rock Lake,2026-05-20,0.37221905111269643,False
-high_rock_lake,High Rock Lake,2026-05-21,0.42855427362752974,False
-high_rock_lake,High Rock Lake,2026-05-22,0.42960382898377236,False
-high_rock_lake,High Rock Lake,2026-05-23,0.4622605144447184,False
-high_rock_lake,High Rock Lake,2026-05-24,0.3753512945001481,False
-high_rock_lake,High Rock Lake,2026-05-25,0.45288645844754344,False
-high_rock_lake,High Rock Lake,2026-05-26,0.3851419771053754,False
-high_rock_lake,High Rock Lake,2026-05-27,0.4166127661059697,False
-high_rock_lake,High Rock Lake,2026-05-28,0.4663636455528566,False
-high_rock_lake,High Rock Lake,2026-05-29,0.4176295824314305,False
-high_rock_lake,High Rock Lake,2026-05-30,0.46480714169991266,False
-high_rock_lake,High Rock Lake,2026-05-31,0.5315419094090588,False
-high_rock_lake,High Rock Lake,2026-06-01,0.39695748043633344,False
-high_rock_lake,High Rock Lake,2026-06-02,0.4353983777396261,False
-high_rock_lake,High Rock Lake,2026-06-03,0.41060931295696446,False
-high_rock_lake,High Rock Lake,2026-06-04,0.4466898048120441,False
-high_rock_lake,High Rock Lake,2026-06-05,0.39426023316876446,False
-high_rock_lake,High Rock Lake,2026-06-06,0.40395110490171315,False
-high_rock_lake,High Rock Lake,2026-06-07,0.4077708879688464,False
-high_rock_lake,High Rock Lake,2026-06-08,0.42447640055750296,False
-high_rock_lake,High Rock Lake,2026-06-09,0.373949070380691,False
-high_rock_lake,High Rock Lake,2026-06-10,0.4044374459682097,False
-high_rock_lake,High Rock Lake,2026-06-11,0.43107876602343215,False
-high_rock_lake,High Rock Lake,2026-06-12,0.5937710158829698,True
-high_rock_lake,High Rock Lake,2026-06-13,0.42905236384630624,False
-high_rock_lake,High Rock Lake,2026-06-14,0.454122837983221,False
-high_rock_lake,High Rock Lake,2026-06-15,0.3952059510552946,False
-high_rock_lake,High Rock Lake,2026-06-16,0.36733071913023224,False
-high_rock_lake,High Rock Lake,2026-06-17,0.39496214773255306,False
-high_rock_lake,High Rock Lake,2026-06-18,0.5099632110940004,False
-high_rock_lake,High Rock Lake,2026-06-19,0.5164844343842261,False
-high_rock_lake,High Rock Lake,2026-06-20,0.38258210890211125,False
-high_rock_lake,High Rock Lake,2026-06-21,0.4027769607390568,False
-high_rock_lake,High Rock Lake,2026-06-22,0.4153942914042478,False
-high_rock_lake,High Rock Lake,2026-06-23,0.40781811938912826,False
-high_rock_lake,High Rock Lake,2026-06-24,0.38281652679272604,False
-high_rock_lake,High Rock Lake,2026-06-25,0.3793101255081703,False
-high_rock_lake,High Rock Lake,2026-06-26,0.40428289847784876,False
-high_rock_lake,High Rock Lake,2026-06-27,0.3853124303107268,False
-high_rock_lake,High Rock Lake,2026-06-28,0.40605279698757313,False
-high_rock_lake,High Rock Lake,2026-06-29,0.38461288991551273,False
-high_rock_lake,High Rock Lake,2026-06-30,0.44121777650599714,False
-high_rock_lake,High Rock Lake,2026-07-01,0.40412020674580085,False
-high_rock_lake,High Rock Lake,2026-07-02,0.41688711625729774,False
-high_rock_lake,High Rock Lake,2026-07-03,0.4162083812135679,False
-high_rock_lake,High Rock Lake,2026-07-04,0.45059676576779795,False
-high_rock_lake,High Rock Lake,2026-07-05,0.5124987009890511,False
-high_rock_lake,High Rock Lake,2026-07-06,0.4484735987067576,False
-high_rock_lake,High Rock Lake,2026-07-07,0.5008758615674662,False
-high_rock_lake,High Rock Lake,2026-07-08,0.4189924500673154,False
-high_rock_lake,High Rock Lake,2026-07-09,0.4092259008526956,False
-high_rock_lake,High Rock Lake,2026-07-10,0.5473764950274347,False
-high_rock_lake,High Rock Lake,2026-07-11,0.47605043732223634,False
-high_rock_lake,High Rock Lake,2026-07-12,0.4370646035230329,False
-high_rock_lake,High Rock Lake,2026-07-13,0.624384772257946,True
-high_rock_lake,High Rock Lake,2026-07-14,0.3786781345393248,False
-high_rock_lake,High Rock Lake,2026-07-15,0.38823569092798726,False
-high_rock_lake,High Rock Lake,2026-07-16,0.42792043668171936,False
-high_rock_lake,High Rock Lake,2026-07-17,0.5243032251098777,False
-high_rock_lake,High Rock Lake,2026-07-18,0.4445864500530874,False
-high_rock_lake,High Rock Lake,2026-07-19,0.4238947926446235,False
-high_rock_lake,High Rock Lake,2026-07-20,0.3859433721030459,False
-high_rock_lake,High Rock Lake,2026-07-21,0.47715508558170733,False
-high_rock_lake,High Rock Lake,2026-07-22,0.5324571229076663,False
-high_rock_lake,High Rock Lake,2026-07-23,0.41182772932823625,False
-high_rock_lake,High Rock Lake,2026-07-24,0.36729030893492914,False
-high_rock_lake,High Rock Lake,2026-07-25,0.5317185292153268,False
-high_rock_lake,High Rock Lake,2026-07-26,0.38663833581133017,False
-high_rock_lake,High Rock Lake,2026-07-27,0.41567126561143225,False
-high_rock_lake,High Rock Lake,2026-07-28,0.5619902650362655,True
-high_rock_lake,High Rock Lake,2026-07-29,0.38318049879300925,False
-high_rock_lake,High Rock Lake,2026-07-30,0.3817910577944908,False
-high_rock_lake,High Rock Lake,2026-07-31,0.38040064864137596,False
-high_rock_lake,High Rock Lake,2026-08-01,0.43873241143125125,False
-high_rock_lake,High Rock Lake,2026-08-02,0.4676028665794619,False
-high_rock_lake,High Rock Lake,2026-08-03,0.38908277292173166,False
-high_rock_lake,High Rock Lake,2026-08-04,0.538908109385572,False
-high_rock_lake,High Rock Lake,2026-08-05,0.42149221614896515,False
-high_rock_lake,High Rock Lake,2026-08-06,0.3880036242831517,False
-high_rock_lake,High Rock Lake,2026-08-07,0.3884025086784927,False
-high_rock_lake,High Rock Lake,2026-08-08,0.39805891665223586,False
-high_rock_lake,High Rock Lake,2026-08-09,0.39137230484418195,False
-high_rock_lake,High Rock Lake,2026-08-10,0.3736008622169517,False
-high_rock_lake,High Rock Lake,2026-08-11,0.42004092838809276,False
-high_rock_lake,High Rock Lake,2026-08-12,0.48132544586843123,False
-high_rock_lake,High Rock Lake,2026-08-13,0.42947130560646896,False
-high_rock_lake,High Rock Lake,2026-08-14,0.5370863431032679,False
-high_rock_lake,High Rock Lake,2026-08-15,0.41923437869953245,False
-high_rock_lake,High Rock Lake,2026-08-16,0.4529025535592864,False
-high_rock_lake,High Rock Lake,2026-08-17,0.3880691084090749,False
-high_rock_lake,High Rock Lake,2026-08-18,0.41976832311796003,False
-high_rock_lake,High Rock Lake,2026-08-19,0.4429374347968684,False
-high_rock_lake,High Rock Lake,2026-08-20,0.4833639183636422,False
-high_rock_lake,High Rock Lake,2026-08-21,0.6571495991093781,True
-high_rock_lake,High Rock Lake,2026-08-22,0.48029845525257775,False
-high_rock_lake,High Rock Lake,2026-08-23,0.4163525353992413,False
-high_rock_lake,High Rock Lake,2026-08-24,0.37306724170894057,False
-high_rock_lake,High Rock Lake,2026-08-25,0.37089789806679135,False
-high_rock_lake,High Rock Lake,2026-08-26,0.4287967769358929,False
-high_rock_lake,High Rock Lake,2026-08-27,0.532646445159619,False
-high_rock_lake,High Rock Lake,2026-08-28,0.39888734181023366,False
-high_rock_lake,High Rock Lake,2026-08-29,0.41272637141980184,False
-high_rock_lake,High Rock Lake,2026-08-30,0.3782978261545584,False
-high_rock_lake,High Rock Lake,2026-08-31,0.38606025880983885,False
-high_rock_lake,High Rock Lake,2026-09-01,0.40424476558569167,False
-high_rock_lake,High Rock Lake,2026-09-02,0.4284206081508004,False
-high_rock_lake,High Rock Lake,2026-09-03,0.4132232379882423,False
-high_rock_lake,High Rock Lake,2026-09-04,0.40778037479973633,False
-high_rock_lake,High Rock Lake,2026-09-05,0.48333435509059874,False
-high_rock_lake,High Rock Lake,2026-09-06,0.40828756516334314,False
-high_rock_lake,High Rock Lake,2026-09-07,0.3853325316526016,False
-high_rock_lake,High Rock Lake,2026-09-08,0.39829990920711633,False
-high_rock_lake,High Rock Lake,2026-09-09,0.38557332916188564,False
-high_rock_lake,High Rock Lake,2026-09-10,0.38720257618119247,False
-high_rock_lake,High Rock Lake,2026-09-11,0.4072756321520378,False
-high_rock_lake,High Rock Lake,2026-09-12,0.4316898113501772,False
-high_rock_lake,High Rock Lake,2026-09-13,0.41148282391740787,False
-high_rock_lake,High Rock Lake,2026-09-14,0.3951233916938268,False
-high_rock_lake,High Rock Lake,2026-09-15,0.3878740449573917,False
-high_rock_lake,High Rock Lake,2026-09-16,0.3937938918965551,False
-high_rock_lake,High Rock Lake,2026-09-17,0.39583832205300046,False
-high_rock_lake,High Rock Lake,2026-09-18,0.4113217955754681,False
-high_rock_lake,High Rock Lake,2026-09-19,0.40542446777135943,False
-high_rock_lake,High Rock Lake,2026-09-20,0.3798287813992925,False
-high_rock_lake,High Rock Lake,2026-09-21,0.4347805221648258,False
-high_rock_lake,High Rock Lake,2026-09-22,0.43088348298025053,False
-high_rock_lake,High Rock Lake,2026-09-23,0.5438689058109443,False
-high_rock_lake,High Rock Lake,2026-09-24,0.5422605077972078,False
-high_rock_lake,High Rock Lake,2026-09-25,0.4067755890119847,False
-high_rock_lake,High Rock Lake,2026-09-26,0.4388931431732675,False
-high_rock_lake,High Rock Lake,2026-09-27,0.4283216609656009,False
-high_rock_lake,High Rock Lake,2026-09-28,0.4086653165603122,False
-high_rock_lake,High Rock Lake,2026-09-29,0.4180024958541497,False
-high_rock_lake,High Rock Lake,2026-09-30,0.3955987745283276,False
-high_rock_lake,High Rock Lake,2026-10-01,0.37678825305190994,False
-high_rock_lake,High Rock Lake,2026-10-02,0.37807234550932384,False
-high_rock_lake,High Rock Lake,2026-10-03,0.6254035264348273,True
-high_rock_lake,High Rock Lake,2026-10-04,0.46382863734309887,False
-high_rock_lake,High Rock Lake,2026-10-05,0.3990534951613797,False
-high_rock_lake,High Rock Lake,2026-10-06,0.403861794197399,False
-high_rock_lake,High Rock Lake,2026-10-07,0.4220857990361775,False
-high_rock_lake,High Rock Lake,2026-10-08,0.39392690750612896,False
-high_rock_lake,High Rock Lake,2026-10-09,0.397386600809902,False
-high_rock_lake,High Rock Lake,2026-10-10,0.40791873687218905,False
-high_rock_lake,High Rock Lake,2026-10-11,0.5545795160113222,False
-high_rock_lake,High Rock Lake,2026-10-12,0.3956820420800142,False
-high_rock_lake,High Rock Lake,2026-10-13,0.4150661721798859,False
-high_rock_lake,High Rock Lake,2026-10-14,0.38167700481740297,False
-high_rock_lake,High Rock Lake,2026-10-15,0.408087000963074,False
-high_rock_lake,High Rock Lake,2026-10-16,0.4688783668073928,False
-high_rock_lake,High Rock Lake,2026-10-17,0.4933093686474491,False
-high_rock_lake,High Rock Lake,2026-10-18,0.46725989018288494,False
-high_rock_lake,High Rock Lake,2026-10-19,0.44875100495353254,False
-high_rock_lake,High Rock Lake,2026-10-20,0.43699261124634553,False
-high_rock_lake,High Rock Lake,2026-10-21,0.41434189802564014,False
-high_rock_lake,High Rock Lake,2026-10-22,0.43287697928692315,False
-high_rock_lake,High Rock Lake,2026-10-23,0.41973235601916936,False
-high_rock_lake,High Rock Lake,2026-10-24,0.43435599187550555,False
-high_rock_lake,High Rock Lake,2026-10-25,0.4353105277540046,False
-high_rock_lake,High Rock Lake,2026-10-26,0.4548365600643373,False
-high_rock_lake,High Rock Lake,2026-10-27,0.4252065871970592,False
-high_rock_lake,High Rock Lake,2026-10-28,0.4156115201497331,False
-high_rock_lake,High Rock Lake,2026-10-29,0.41829724680410985,False
-high_rock_lake,High Rock Lake,2026-10-30,0.4993830205152563,False
-high_rock_lake,High Rock Lake,2026-10-31,0.4060091986950476,False
-high_rock_lake,High Rock Lake,2026-11-01,0.4648559450576983,False
-high_rock_lake,High Rock Lake,2026-11-02,0.4229206463856436,False
-high_rock_lake,High Rock Lake,2026-11-03,0.4162898855406758,False
-high_rock_lake,High Rock Lake,2026-11-04,0.40571761983714677,False
-high_rock_lake,High Rock Lake,2026-11-05,0.42235239634447863,False
-high_rock_lake,High Rock Lake,2026-11-06,0.4675719047772524,False
-high_rock_lake,High Rock Lake,2026-11-07,0.40937773117861836,False
-high_rock_lake,High Rock Lake,2026-11-08,0.4398949044485917,False
-high_rock_lake,High Rock Lake,2026-11-14,0.554122094479509,False
-high_rock_lake,High Rock Lake,2026-11-15,0.55817666150404,False
-high_rock_lake,High Rock Lake,2026-11-16,0.5513273571618433,False
-high_rock_lake,High Rock Lake,2026-11-17,0.516021876907494,False
-high_rock_lake,High Rock Lake,2026-11-18,0.5052868982133071,False
-high_rock_lake,High Rock Lake,2026-11-19,0.516494783084562,False
-high_rock_lake,High Rock Lake,2026-11-20,0.46064315826459773,False
-high_rock_lake,High Rock Lake,2026-11-21,0.43860726526397376,False
-high_rock_lake,High Rock Lake,2026-11-22,0.5257214065046366,False
-high_rock_lake,High Rock Lake,2026-11-23,0.40901128852584573,False
-high_rock_lake,High Rock Lake,2026-11-24,0.5004138788041828,False
-high_rock_lake,High Rock Lake,2026-11-25,0.7316024259119831,True
-high_rock_lake,High Rock Lake,2026-11-26,0.6597558840835209,True
-high_rock_lake,High Rock Lake,2026-11-27,0.6251761782975024,True
-high_rock_lake,High Rock Lake,2026-11-28,0.4590875050312888,False
-high_rock_lake,High Rock Lake,2026-11-29,0.6209068389885839,True
-high_rock_lake,High Rock Lake,2026-11-30,0.5357915591224706,False
-high_rock_lake,High Rock Lake,2026-12-01,0.5200756032155183,False
-high_rock_lake,High Rock Lake,2026-12-02,0.5354892633536461,False
-high_rock_lake,High Rock Lake,2026-12-03,0.49433494094371483,False
-high_rock_lake,High Rock Lake,2026-12-04,0.5051454741311275,False
-high_rock_lake,High Rock Lake,2026-12-05,0.42636059755350175,False
-high_rock_lake,High Rock Lake,2026-12-06,0.4807398484890798,False
-high_rock_lake,High Rock Lake,2026-12-07,0.5551300863829265,False
-high_rock_lake,High Rock Lake,2026-12-08,0.4472527051913413,False
-high_rock_lake,High Rock Lake,2026-12-09,0.6759957826289799,True
-lake_norman,Lake Norman,2026-05-02,0.43347957170113394,False
-lake_norman,Lake Norman,2026-05-03,0.437347988013835,False
-lake_norman,Lake Norman,2026-05-04,0.47411079410695495,False
-lake_norman,Lake Norman,2026-05-05,0.4762586282181754,False
-lake_norman,Lake Norman,2026-05-06,0.4579963543616729,False
-lake_norman,Lake Norman,2026-05-07,0.6667107336551422,True
-lake_norman,Lake Norman,2026-05-08,0.4278041352468126,False
-lake_norman,Lake Norman,2026-05-09,0.4128438790013193,False
-lake_norman,Lake Norman,2026-05-10,0.4843118956373008,False
-lake_norman,Lake Norman,2026-05-11,0.4347373117533977,False
-lake_norman,Lake Norman,2026-05-12,0.40358643442989084,False
-lake_norman,Lake Norman,2026-05-13,0.46500351214533947,False
-lake_norman,Lake Norman,2026-05-14,0.45417514924432434,False
-lake_norman,Lake Norman,2026-05-15,0.43401111366942546,False
-lake_norman,Lake Norman,2026-05-16,0.4690944222206815,False
-lake_norman,Lake Norman,2026-05-17,0.4221441191169176,False
-lake_norman,Lake Norman,2026-05-18,0.3779848051398319,False
-lake_norman,Lake Norman,2026-05-19,0.37639769244830745,False
-lake_norman,Lake Norman,2026-05-20,0.37015026071890206,False
-lake_norman,Lake Norman,2026-05-21,0.4123066776562342,False
-lake_norman,Lake Norman,2026-05-22,0.42253696973461763,False
-lake_norman,Lake Norman,2026-05-23,0.41734680858027445,False
-lake_norman,Lake Norman,2026-05-24,0.3915510760133807,False
-lake_norman,Lake Norman,2026-05-25,0.6853311878700594,True
-lake_norman,Lake Norman,2026-05-26,0.5055279355140356,False
-lake_norman,Lake Norman,2026-05-27,0.4020259388233726,False
-lake_norman,Lake Norman,2026-05-28,0.3927859226207259,False
-lake_norman,Lake Norman,2026-05-29,0.3803587287531225,False
-lake_norman,Lake Norman,2026-05-30,0.472950876138417,False
-lake_norman,Lake Norman,2026-05-31,0.5102649895253282,False
-lake_norman,Lake Norman,2026-06-01,0.4247377546082388,False
-lake_norman,Lake Norman,2026-06-02,0.4147504274260996,False
-lake_norman,Lake Norman,2026-06-03,0.3999392509923235,False
-lake_norman,Lake Norman,2026-06-04,0.4481574359435356,False
-lake_norman,Lake Norman,2026-06-05,0.3895716601817869,False
-lake_norman,Lake Norman,2026-06-06,0.39080439416547913,False
-lake_norman,Lake Norman,2026-06-07,0.396165625133601,False
-lake_norman,Lake Norman,2026-06-08,0.36982819639465564,False
-lake_norman,Lake Norman,2026-06-09,0.6289493503295456,True
-lake_norman,Lake Norman,2026-06-10,0.3796083127282377,False
-lake_norman,Lake Norman,2026-06-11,0.41959753449880266,False
-lake_norman,Lake Norman,2026-06-12,0.5755921985607737,False
-lake_norman,Lake Norman,2026-06-13,0.42780609408366405,False
-lake_norman,Lake Norman,2026-06-14,0.4141033975973769,False
-lake_norman,Lake Norman,2026-06-15,0.37939505782314825,False
-lake_norman,Lake Norman,2026-06-16,0.37615514283081586,False
-lake_norman,Lake Norman,2026-06-17,0.3956879858919188,False
-lake_norman,Lake Norman,2026-06-18,0.49884275247630655,False
-lake_norman,Lake Norman,2026-06-19,0.44526178005272077,False
-lake_norman,Lake Norman,2026-06-20,0.38700671093458433,False
-lake_norman,Lake Norman,2026-06-21,0.39802641990757337,False
-lake_norman,Lake Norman,2026-06-22,0.4508421455702256,False
-lake_norman,Lake Norman,2026-06-23,0.42783325261490385,False
-lake_norman,Lake Norman,2026-06-24,0.38102892069771016,False
-lake_norman,Lake Norman,2026-06-25,0.37945092792991664,False
-lake_norman,Lake Norman,2026-06-26,0.385128738585587,False
-lake_norman,Lake Norman,2026-06-27,0.396810785452795,False
-lake_norman,Lake Norman,2026-06-28,0.42487662102861845,False
-lake_norman,Lake Norman,2026-06-29,0.3661110382652474,False
-lake_norman,Lake Norman,2026-06-30,0.3913463643496473,False
-lake_norman,Lake Norman,2026-07-01,0.4183275634751065,False
-lake_norman,Lake Norman,2026-07-02,0.4052705656579731,False
-lake_norman,Lake Norman,2026-07-03,0.4176982825526048,False
-lake_norman,Lake Norman,2026-07-04,0.4368129799641688,False
-lake_norman,Lake Norman,2026-07-05,0.4609652329535405,False
-lake_norman,Lake Norman,2026-07-06,0.3921263992281699,False
-lake_norman,Lake Norman,2026-07-07,0.4031262973819239,False
-lake_norman,Lake Norman,2026-07-08,0.46317808084662954,False
-lake_norman,Lake Norman,2026-07-09,0.4477516898646245,False
-lake_norman,Lake Norman,2026-07-10,0.6213280902066725,True
-lake_norman,Lake Norman,2026-07-11,0.4681656431837876,False
-lake_norman,Lake Norman,2026-07-12,0.41727843764574846,False
-lake_norman,Lake Norman,2026-07-13,0.5343341411326158,False
-lake_norman,Lake Norman,2026-07-14,0.39348762987730257,False
-lake_norman,Lake Norman,2026-07-15,0.383193688142642,False
-lake_norman,Lake Norman,2026-07-16,0.44167389020630077,False
-lake_norman,Lake Norman,2026-07-17,0.4959003788626982,False
-lake_norman,Lake Norman,2026-07-18,0.45822957794891706,False
-lake_norman,Lake Norman,2026-07-19,0.38991624511056144,False
-lake_norman,Lake Norman,2026-07-20,0.43224205696766443,False
-lake_norman,Lake Norman,2026-07-21,0.5576889336232532,False
-lake_norman,Lake Norman,2026-07-22,0.5034342124777954,False
-lake_norman,Lake Norman,2026-07-23,0.39937441430374837,False
-lake_norman,Lake Norman,2026-07-24,0.3734204136006053,False
-lake_norman,Lake Norman,2026-07-25,0.46358239483146774,False
-lake_norman,Lake Norman,2026-07-26,0.4005147582069698,False
-lake_norman,Lake Norman,2026-07-27,0.4165338923842552,False
-lake_norman,Lake Norman,2026-07-28,0.473937426189401,False
-lake_norman,Lake Norman,2026-07-29,0.38716078907728285,False
-lake_norman,Lake Norman,2026-07-30,0.37887750489600164,False
-lake_norman,Lake Norman,2026-07-31,0.38936641600693483,False
-lake_norman,Lake Norman,2026-08-01,0.3703419582877252,False
-lake_norman,Lake Norman,2026-08-02,0.4427204323416211,False
-lake_norman,Lake Norman,2026-08-03,0.3753711691066982,False
-lake_norman,Lake Norman,2026-08-04,0.41076999755723775,False
-lake_norman,Lake Norman,2026-08-05,0.4345704839560343,False
-lake_norman,Lake Norman,2026-08-06,0.3827141860000237,False
-lake_norman,Lake Norman,2026-08-07,0.379957170158605,False
-lake_norman,Lake Norman,2026-08-08,0.3792984889288983,False
-lake_norman,Lake Norman,2026-08-09,0.38488710253395003,False
-lake_norman,Lake Norman,2026-08-10,0.3749602823576216,False
-lake_norman,Lake Norman,2026-08-11,0.39229632787070884,False
-lake_norman,Lake Norman,2026-08-12,0.41761866641779716,False
-lake_norman,Lake Norman,2026-08-13,0.43028691271910385,False
-lake_norman,Lake Norman,2026-08-14,0.4786737453463705,False
-lake_norman,Lake Norman,2026-08-15,0.42096000012146606,False
-lake_norman,Lake Norman,2026-08-16,0.4771437267885677,False
-lake_norman,Lake Norman,2026-08-17,0.43009067847990307,False
-lake_norman,Lake Norman,2026-08-18,0.4129795921003764,False
-lake_norman,Lake Norman,2026-08-19,0.4037978047624004,False
-lake_norman,Lake Norman,2026-08-20,0.47960487450337225,False
-lake_norman,Lake Norman,2026-08-21,0.4423775343140407,False
-lake_norman,Lake Norman,2026-08-22,0.41226946239361295,False
-lake_norman,Lake Norman,2026-08-23,0.4102716455079013,False
-lake_norman,Lake Norman,2026-08-24,0.3777047343630059,False
-lake_norman,Lake Norman,2026-08-25,0.3786011248478992,False
-lake_norman,Lake Norman,2026-08-26,0.410758244990358,False
-lake_norman,Lake Norman,2026-08-27,0.4754896229339303,False
-lake_norman,Lake Norman,2026-08-28,0.40485768478494844,False
-lake_norman,Lake Norman,2026-08-29,0.39792370137868005,False
-lake_norman,Lake Norman,2026-08-30,0.39174272659496806,False
-lake_norman,Lake Norman,2026-08-31,0.4175601326686138,False
-lake_norman,Lake Norman,2026-09-01,0.42434475503857294,False
-lake_norman,Lake Norman,2026-09-02,0.4591298949990951,False
-lake_norman,Lake Norman,2026-09-03,0.41171553671497635,False
-lake_norman,Lake Norman,2026-09-04,0.3969910196554944,False
-lake_norman,Lake Norman,2026-09-05,0.5443791193293519,False
-lake_norman,Lake Norman,2026-09-06,0.41765799115549596,False
-lake_norman,Lake Norman,2026-09-07,0.3852002967033937,False
-lake_norman,Lake Norman,2026-09-08,0.38259688243030227,False
-lake_norman,Lake Norman,2026-09-09,0.39384046240111514,False
-lake_norman,Lake Norman,2026-09-10,0.39673245780434924,False
-lake_norman,Lake Norman,2026-09-11,0.44033201260190735,False
-lake_norman,Lake Norman,2026-09-12,0.43495924101752,False
-lake_norman,Lake Norman,2026-09-13,0.39773952694549747,False
-lake_norman,Lake Norman,2026-09-14,0.4017550413630955,False
-lake_norman,Lake Norman,2026-09-15,0.39440602141174713,False
-lake_norman,Lake Norman,2026-09-16,0.3766886146858006,False
-lake_norman,Lake Norman,2026-09-17,0.412172448811771,False
-lake_norman,Lake Norman,2026-09-18,0.40775913260742735,False
-lake_norman,Lake Norman,2026-09-19,0.37550310896017486,False
-lake_norman,Lake Norman,2026-09-20,0.3773310504305826,False
-lake_norman,Lake Norman,2026-09-21,0.39494901405680277,False
-lake_norman,Lake Norman,2026-09-22,0.5707457940464019,False
-lake_norman,Lake Norman,2026-09-23,0.6374205906931634,True
-lake_norman,Lake Norman,2026-09-24,0.5238858170117805,False
-lake_norman,Lake Norman,2026-09-25,0.4064749907959607,False
-lake_norman,Lake Norman,2026-09-26,0.4298555064464478,False
-lake_norman,Lake Norman,2026-09-27,0.4145530329097849,False
-lake_norman,Lake Norman,2026-09-28,0.4198848800474013,False
-lake_norman,Lake Norman,2026-09-29,0.4076947730472254,False
-lake_norman,Lake Norman,2026-09-30,0.4057446691313578,False
-lake_norman,Lake Norman,2026-10-01,0.38111774253173664,False
-lake_norman,Lake Norman,2026-10-02,0.37826012967205647,False
-lake_norman,Lake Norman,2026-10-03,0.5793671965421151,False
-lake_norman,Lake Norman,2026-10-04,0.446917359768697,False
-lake_norman,Lake Norman,2026-10-05,0.3958472587001085,False
-lake_norman,Lake Norman,2026-10-06,0.3915550534554885,False
-lake_norman,Lake Norman,2026-10-07,0.41478433575941953,False
-lake_norman,Lake Norman,2026-10-08,0.39627770022073405,False
-lake_norman,Lake Norman,2026-10-09,0.3951221673451923,False
-lake_norman,Lake Norman,2026-10-10,0.4307255752534177,False
-lake_norman,Lake Norman,2026-10-11,0.560926989297205,False
-lake_norman,Lake Norman,2026-10-12,0.39226918750001194,False
-lake_norman,Lake Norman,2026-10-13,0.40492256288273526,False
-lake_norman,Lake Norman,2026-10-14,0.3876659314538883,False
-lake_norman,Lake Norman,2026-10-15,0.39546415738860197,False
-lake_norman,Lake Norman,2026-10-16,0.4817974824943324,False
-lake_norman,Lake Norman,2026-10-17,0.450930662272197,False
-lake_norman,Lake Norman,2026-10-18,0.46257724428677344,False
-lake_norman,Lake Norman,2026-10-19,0.4617317163558009,False
-lake_norman,Lake Norman,2026-10-20,0.4457986118794052,False
-lake_norman,Lake Norman,2026-10-21,0.4148250325962542,False
-lake_norman,Lake Norman,2026-10-22,0.41867991694407114,False
-lake_norman,Lake Norman,2026-10-23,0.4152967565077659,False
-lake_norman,Lake Norman,2026-10-24,0.44197425354637815,False
-lake_norman,Lake Norman,2026-10-25,0.43274414138050876,False
-lake_norman,Lake Norman,2026-10-26,0.495655494259626,False
-lake_norman,Lake Norman,2026-10-27,0.41875679711180547,False
-lake_norman,Lake Norman,2026-10-28,0.4092964295831882,False
-lake_norman,Lake Norman,2026-10-29,0.4079595348616626,False
-lake_norman,Lake Norman,2026-10-30,0.43875965626176344,False
-lake_norman,Lake Norman,2026-10-31,0.40482580009104036,False
-lake_norman,Lake Norman,2026-11-01,0.649593908914706,True
-lake_norman,Lake Norman,2026-11-02,0.4072348813681771,False
-lake_norman,Lake Norman,2026-11-03,0.40500482763796597,False
-lake_norman,Lake Norman,2026-11-04,0.41200132374301884,False
-lake_norman,Lake Norman,2026-11-05,0.40583001480623454,False
-lake_norman,Lake Norman,2026-11-06,0.42206040169612274,False
-lake_norman,Lake Norman,2026-11-07,0.41275813739421474,False
-lake_norman,Lake Norman,2026-11-08,0.396965590980279,False
-lake_norman,Lake Norman,2026-11-14,0.5422462098047475,False
-lake_norman,Lake Norman,2026-11-15,0.5261179041166938,False
-lake_norman,Lake Norman,2026-11-16,0.5146488709845016,False
-lake_norman,Lake Norman,2026-11-17,0.5404733873633418,False
-lake_norman,Lake Norman,2026-11-18,0.4981994348827466,False
-lake_norman,Lake Norman,2026-11-19,0.49380881626066064,False
-lake_norman,Lake Norman,2026-11-20,0.46427318118760413,False
-lake_norman,Lake Norman,2026-11-21,0.4443457824640411,False
-lake_norman,Lake Norman,2026-11-22,0.4789518378740831,False
-lake_norman,Lake Norman,2026-11-23,0.42715825860178686,False
-lake_norman,Lake Norman,2026-11-24,0.5204593929125507,False
-lake_norman,Lake Norman,2026-11-25,0.6984455733857922,True
-lake_norman,Lake Norman,2026-11-26,0.6197865802687154,True
-lake_norman,Lake Norman,2026-11-27,0.5944070348275889,True
-lake_norman,Lake Norman,2026-11-28,0.4578359123247013,False
-lake_norman,Lake Norman,2026-11-29,0.5941524258934221,False
-lake_norman,Lake Norman,2026-11-30,0.5413642668680898,False
-lake_norman,Lake Norman,2026-12-01,0.5081799246415685,False
-lake_norman,Lake Norman,2026-12-02,0.5539527133494616,False
-lake_norman,Lake Norman,2026-12-03,0.49142706876402736,False
-lake_norman,Lake Norman,2026-12-04,0.6173177829726427,True
-lake_norman,Lake Norman,2026-12-05,0.3956473923371124,False
-lake_norman,Lake Norman,2026-12-06,0.4503218297420017,False
-lake_norman,Lake Norman,2026-12-07,0.5075460186171261,False
-lake_norman,Lake Norman,2026-12-08,0.4397837099789752,False
-lake_norman,Lake Norman,2026-12-09,0.6344361481824585,True
-lake_tillery,Lake Tillery,2026-05-02,0.4876778284452593,False
-lake_tillery,Lake Tillery,2026-05-03,0.4299919749148896,False
-lake_tillery,Lake Tillery,2026-05-04,0.44684718331203593,False
-lake_tillery,Lake Tillery,2026-05-05,0.4337946620021618,False
-lake_tillery,Lake Tillery,2026-05-06,0.43065544038713754,False
-lake_tillery,Lake Tillery,2026-05-07,0.6408112561545355,True
-lake_tillery,Lake Tillery,2026-05-08,0.45435338716885176,False
-lake_tillery,Lake Tillery,2026-05-09,0.4277306707929726,False
-lake_tillery,Lake Tillery,2026-05-10,0.44429680023161183,False
-lake_tillery,Lake Tillery,2026-05-11,0.42198797304653535,False
-lake_tillery,Lake Tillery,2026-05-12,0.40812947589691373,False
-lake_tillery,Lake Tillery,2026-05-13,0.45405820564951915,False
-lake_tillery,Lake Tillery,2026-05-14,0.4640174469656121,False
-lake_tillery,Lake Tillery,2026-05-15,0.44011716873373585,False
-lake_tillery,Lake Tillery,2026-05-16,0.4785857756459629,False
-lake_tillery,Lake Tillery,2026-05-17,0.41625852837891375,False
-lake_tillery,Lake Tillery,2026-05-18,0.37794979586046085,False
-lake_tillery,Lake Tillery,2026-05-19,0.38087582695289196,False
-lake_tillery,Lake Tillery,2026-05-20,0.3806899156835493,False
-lake_tillery,Lake Tillery,2026-05-21,0.4052720782234057,False
-lake_tillery,Lake Tillery,2026-05-22,0.4572992403864309,False
-lake_tillery,Lake Tillery,2026-05-23,0.4253038710571435,False
-lake_tillery,Lake Tillery,2026-05-24,0.37356662947276525,False
-lake_tillery,Lake Tillery,2026-05-25,0.40859499843282765,False
-lake_tillery,Lake Tillery,2026-05-26,0.39380920425930827,False
-lake_tillery,Lake Tillery,2026-05-27,0.3944009717430557,False
-lake_tillery,Lake Tillery,2026-05-28,0.38223603354235536,False
-lake_tillery,Lake Tillery,2026-05-29,0.4242592982449933,False
-lake_tillery,Lake Tillery,2026-05-30,0.47826712928043996,False
-lake_tillery,Lake Tillery,2026-05-31,0.543308634589743,False
-lake_tillery,Lake Tillery,2026-06-01,0.41946640349151504,False
-lake_tillery,Lake Tillery,2026-06-02,0.4142910818908606,False
-lake_tillery,Lake Tillery,2026-06-03,0.39482701421240285,False
-lake_tillery,Lake Tillery,2026-06-04,0.4756199131553831,False
-lake_tillery,Lake Tillery,2026-06-05,0.4154583693526661,False
-lake_tillery,Lake Tillery,2026-06-06,0.3840483178195461,False
-lake_tillery,Lake Tillery,2026-06-07,0.40276181343163314,False
-lake_tillery,Lake Tillery,2026-06-08,0.5631525336313845,False
-lake_tillery,Lake Tillery,2026-06-09,0.37603927199323905,False
-lake_tillery,Lake Tillery,2026-06-10,0.4028186266227157,False
-lake_tillery,Lake Tillery,2026-06-11,0.4190924934545827,False
-lake_tillery,Lake Tillery,2026-06-12,0.5177958703505396,False
-lake_tillery,Lake Tillery,2026-06-13,0.41043353522855336,False
-lake_tillery,Lake Tillery,2026-06-14,0.42016787894290397,False
-lake_tillery,Lake Tillery,2026-06-15,0.3795581560181598,False
-lake_tillery,Lake Tillery,2026-06-16,0.370957448129711,False
-lake_tillery,Lake Tillery,2026-06-17,0.38942542319988405,False
-lake_tillery,Lake Tillery,2026-06-18,0.5341581305038658,False
-lake_tillery,Lake Tillery,2026-06-19,0.4917649111995157,False
-lake_tillery,Lake Tillery,2026-06-20,0.3810839060479331,False
-lake_tillery,Lake Tillery,2026-06-21,0.40256323907441083,False
-lake_tillery,Lake Tillery,2026-06-22,0.4015937273540442,False
-lake_tillery,Lake Tillery,2026-06-23,0.5082883564164532,False
-lake_tillery,Lake Tillery,2026-06-24,0.3765225627178466,False
-lake_tillery,Lake Tillery,2026-06-25,0.3890416222205971,False
-lake_tillery,Lake Tillery,2026-06-26,0.3936463964167347,False
-lake_tillery,Lake Tillery,2026-06-27,0.3964409763722161,False
-lake_tillery,Lake Tillery,2026-06-28,0.4171679113133638,False
-lake_tillery,Lake Tillery,2026-06-29,0.373319064617228,False
-lake_tillery,Lake Tillery,2026-06-30,0.4136457184156712,False
-lake_tillery,Lake Tillery,2026-07-01,0.39362571628465726,False
-lake_tillery,Lake Tillery,2026-07-02,0.40300671368474034,False
-lake_tillery,Lake Tillery,2026-07-03,0.41295592385640684,False
-lake_tillery,Lake Tillery,2026-07-04,0.43186972053697437,False
-lake_tillery,Lake Tillery,2026-07-05,0.4412606794876142,False
-lake_tillery,Lake Tillery,2026-07-06,0.4968120146975119,False
-lake_tillery,Lake Tillery,2026-07-07,0.40315346807461777,False
-lake_tillery,Lake Tillery,2026-07-08,0.41423511466268115,False
-lake_tillery,Lake Tillery,2026-07-09,0.40471313147738397,False
-lake_tillery,Lake Tillery,2026-07-10,0.49730545043353946,False
-lake_tillery,Lake Tillery,2026-07-11,0.5815928791331807,True
-lake_tillery,Lake Tillery,2026-07-12,0.48904478953479313,False
-lake_tillery,Lake Tillery,2026-07-13,0.4012479971563894,False
-lake_tillery,Lake Tillery,2026-07-14,0.37229441738934493,False
-lake_tillery,Lake Tillery,2026-07-15,0.43565674995004683,False
-lake_tillery,Lake Tillery,2026-07-16,0.4154723081632018,False
-lake_tillery,Lake Tillery,2026-07-17,0.47414420285935005,False
-lake_tillery,Lake Tillery,2026-07-18,0.42758897512557387,False
-lake_tillery,Lake Tillery,2026-07-19,0.3988419046353597,False
-lake_tillery,Lake Tillery,2026-07-20,0.38895501296195617,False
-lake_tillery,Lake Tillery,2026-07-21,0.5148189497560116,False
-lake_tillery,Lake Tillery,2026-07-22,0.495008211616955,False
-lake_tillery,Lake Tillery,2026-07-23,0.43465490507241245,False
-lake_tillery,Lake Tillery,2026-07-24,0.37577819612136537,False
-lake_tillery,Lake Tillery,2026-07-25,0.4504121627159995,False
-lake_tillery,Lake Tillery,2026-07-26,0.388907717323585,False
-lake_tillery,Lake Tillery,2026-07-27,0.4091085771933252,False
-lake_tillery,Lake Tillery,2026-07-28,0.40980149351540396,False
-lake_tillery,Lake Tillery,2026-07-29,0.3794756797023395,False
-lake_tillery,Lake Tillery,2026-07-30,0.3769477678408278,False
-lake_tillery,Lake Tillery,2026-07-31,0.37345956667508695,False
-lake_tillery,Lake Tillery,2026-08-01,0.49183192194386083,False
-lake_tillery,Lake Tillery,2026-08-02,0.4589510720984088,False
-lake_tillery,Lake Tillery,2026-08-03,0.4001629381493737,False
-lake_tillery,Lake Tillery,2026-08-04,0.595044533233545,True
-lake_tillery,Lake Tillery,2026-08-05,0.4042083294399892,False
-lake_tillery,Lake Tillery,2026-08-06,0.40665324166998756,False
-lake_tillery,Lake Tillery,2026-08-07,0.37472156378380206,False
-lake_tillery,Lake Tillery,2026-08-08,0.38427247731451536,False
-lake_tillery,Lake Tillery,2026-08-09,0.38178538880435764,False
-lake_tillery,Lake Tillery,2026-08-10,0.37566439256339623,False
-lake_tillery,Lake Tillery,2026-08-11,0.3905774559291089,False
-lake_tillery,Lake Tillery,2026-08-12,0.4544547602356312,False
-lake_tillery,Lake Tillery,2026-08-13,0.4494863719370555,False
-lake_tillery,Lake Tillery,2026-08-14,0.5080226682165914,False
-lake_tillery,Lake Tillery,2026-08-15,0.42409813366864,False
-lake_tillery,Lake Tillery,2026-08-16,0.4849907782541758,False
-lake_tillery,Lake Tillery,2026-08-17,0.41416904333613364,False
-lake_tillery,Lake Tillery,2026-08-18,0.43889455115219456,False
-lake_tillery,Lake Tillery,2026-08-19,0.45707875929919634,False
-lake_tillery,Lake Tillery,2026-08-20,0.5340549242114446,False
-lake_tillery,Lake Tillery,2026-08-21,0.6435999552764669,True
-lake_tillery,Lake Tillery,2026-08-22,0.4081261750404331,False
-lake_tillery,Lake Tillery,2026-08-23,0.4059101286485173,False
-lake_tillery,Lake Tillery,2026-08-24,0.377607228610175,False
-lake_tillery,Lake Tillery,2026-08-25,0.37848408128137734,False
-lake_tillery,Lake Tillery,2026-08-26,0.44147120403756335,False
-lake_tillery,Lake Tillery,2026-08-27,0.5078079979479012,False
-lake_tillery,Lake Tillery,2026-08-28,0.38001178989446766,False
-lake_tillery,Lake Tillery,2026-08-29,0.4688347956787817,False
-lake_tillery,Lake Tillery,2026-08-30,0.38122890853341296,False
-lake_tillery,Lake Tillery,2026-08-31,0.38695612727637735,False
-lake_tillery,Lake Tillery,2026-09-01,0.39226977616494374,False
-lake_tillery,Lake Tillery,2026-09-02,0.4534344224644425,False
-lake_tillery,Lake Tillery,2026-09-03,0.39768147307841184,False
-lake_tillery,Lake Tillery,2026-09-04,0.3990802402306757,False
-lake_tillery,Lake Tillery,2026-09-05,0.4374053180262711,False
-lake_tillery,Lake Tillery,2026-09-06,0.37976066753583637,False
-lake_tillery,Lake Tillery,2026-09-07,0.3807441277396427,False
-lake_tillery,Lake Tillery,2026-09-08,0.38038138949292927,False
-lake_tillery,Lake Tillery,2026-09-09,0.38198621309630454,False
-lake_tillery,Lake Tillery,2026-09-10,0.39632397508695333,False
-lake_tillery,Lake Tillery,2026-09-11,0.4269621316173709,False
-lake_tillery,Lake Tillery,2026-09-12,0.46061621361515925,False
-lake_tillery,Lake Tillery,2026-09-13,0.5049844478768563,False
-lake_tillery,Lake Tillery,2026-09-14,0.3850278197569311,False
-lake_tillery,Lake Tillery,2026-09-15,0.40897964813780024,False
-lake_tillery,Lake Tillery,2026-09-16,0.374008365656275,False
-lake_tillery,Lake Tillery,2026-09-17,0.3895811154470171,False
-lake_tillery,Lake Tillery,2026-09-18,0.40949277438972725,False
-lake_tillery,Lake Tillery,2026-09-19,0.37859522629992964,False
-lake_tillery,Lake Tillery,2026-09-20,0.4012033830391496,False
-lake_tillery,Lake Tillery,2026-09-21,0.37957397117191943,False
-lake_tillery,Lake Tillery,2026-09-22,0.42523383173318374,False
-lake_tillery,Lake Tillery,2026-09-23,0.6856942909918442,True
-lake_tillery,Lake Tillery,2026-09-24,0.49310893349781254,False
-lake_tillery,Lake Tillery,2026-09-25,0.41253480260885467,False
-lake_tillery,Lake Tillery,2026-09-26,0.4319939962633862,False
-lake_tillery,Lake Tillery,2026-09-27,0.5124054960482918,False
-lake_tillery,Lake Tillery,2026-09-28,0.42436162268274163,False
-lake_tillery,Lake Tillery,2026-09-29,0.4046073312790913,False
-lake_tillery,Lake Tillery,2026-09-30,0.40029502580807647,False
-lake_tillery,Lake Tillery,2026-10-01,0.3798800030103677,False
-lake_tillery,Lake Tillery,2026-10-02,0.4068912767327857,False
-lake_tillery,Lake Tillery,2026-10-03,0.51829736654964,False
-lake_tillery,Lake Tillery,2026-10-04,0.459704925419286,False
-lake_tillery,Lake Tillery,2026-10-05,0.39899964735713583,False
-lake_tillery,Lake Tillery,2026-10-06,0.3994366860587351,False
-lake_tillery,Lake Tillery,2026-10-07,0.42755868180482826,False
-lake_tillery,Lake Tillery,2026-10-08,0.40461324434346396,False
-lake_tillery,Lake Tillery,2026-10-09,0.3949692869221569,False
-lake_tillery,Lake Tillery,2026-10-10,0.42734171699826606,False
-lake_tillery,Lake Tillery,2026-10-11,0.5406647010040734,False
-lake_tillery,Lake Tillery,2026-10-12,0.39295092879499466,False
-lake_tillery,Lake Tillery,2026-10-13,0.411010487221751,False
-lake_tillery,Lake Tillery,2026-10-14,0.3913840621275836,False
-lake_tillery,Lake Tillery,2026-10-15,0.3868448750135597,False
-lake_tillery,Lake Tillery,2026-10-16,0.4732864216500116,False
-lake_tillery,Lake Tillery,2026-10-17,0.4770634168279819,False
-lake_tillery,Lake Tillery,2026-10-18,0.4546945412536511,False
-lake_tillery,Lake Tillery,2026-10-19,0.44961991374825216,False
-lake_tillery,Lake Tillery,2026-10-20,0.43588248824809145,False
-lake_tillery,Lake Tillery,2026-10-21,0.4117533260042187,False
-lake_tillery,Lake Tillery,2026-10-22,0.4564949655433535,False
-lake_tillery,Lake Tillery,2026-10-23,0.4142708232227835,False
-lake_tillery,Lake Tillery,2026-10-24,0.42656212059118626,False
-lake_tillery,Lake Tillery,2026-10-25,0.4161503122301697,False
-lake_tillery,Lake Tillery,2026-10-26,0.45596503796914944,False
-lake_tillery,Lake Tillery,2026-10-27,0.42753448837426883,False
-lake_tillery,Lake Tillery,2026-10-28,0.4109213582085737,False
-lake_tillery,Lake Tillery,2026-10-29,0.4113922884240365,False
-lake_tillery,Lake Tillery,2026-10-30,0.4269494157154907,False
-lake_tillery,Lake Tillery,2026-10-31,0.41886146323537243,False
-lake_tillery,Lake Tillery,2026-11-01,0.702182941037581,True
-lake_tillery,Lake Tillery,2026-11-02,0.4090719897728108,False
-lake_tillery,Lake Tillery,2026-11-03,0.41716820129502036,False
-lake_tillery,Lake Tillery,2026-11-04,0.3987812713392859,False
-lake_tillery,Lake Tillery,2026-11-05,0.4134978256482983,False
-lake_tillery,Lake Tillery,2026-11-06,0.47536793351944395,False
-lake_tillery,Lake Tillery,2026-11-07,0.40293186354982347,False
-lake_tillery,Lake Tillery,2026-11-08,0.43786947389151565,False
-lake_tillery,Lake Tillery,2026-11-14,0.5448454809529867,False
-lake_tillery,Lake Tillery,2026-11-15,0.5754612968736217,True
-lake_tillery,Lake Tillery,2026-11-16,0.5039491404903199,False
-lake_tillery,Lake Tillery,2026-11-17,0.5154299656966415,False
-lake_tillery,Lake Tillery,2026-11-18,0.4970473064266066,False
-lake_tillery,Lake Tillery,2026-11-19,0.504720923209662,False
-lake_tillery,Lake Tillery,2026-11-20,0.4476292564967702,False
-lake_tillery,Lake Tillery,2026-11-21,0.43214504809324067,False
-lake_tillery,Lake Tillery,2026-11-22,0.4723099796269486,False
-lake_tillery,Lake Tillery,2026-11-23,0.4046218737701749,False
-lake_tillery,Lake Tillery,2026-11-24,0.49099137916258606,False
-lake_tillery,Lake Tillery,2026-11-25,0.7104683681898144,True
-lake_tillery,Lake Tillery,2026-11-26,0.6251256520372237,True
-lake_tillery,Lake Tillery,2026-11-27,0.602760216341627,True
-lake_tillery,Lake Tillery,2026-11-28,0.4802231119727967,False
-lake_tillery,Lake Tillery,2026-11-29,0.5246120433778555,False
-lake_tillery,Lake Tillery,2026-11-30,0.5310460008224338,False
-lake_tillery,Lake Tillery,2026-12-01,0.4970444556526379,False
-lake_tillery,Lake Tillery,2026-12-02,0.536041209485797,False
-lake_tillery,Lake Tillery,2026-12-03,0.5168797487846306,False
-lake_tillery,Lake Tillery,2026-12-04,0.5107089646948951,False
-lake_tillery,Lake Tillery,2026-12-05,0.40750081533246096,False
-lake_tillery,Lake Tillery,2026-12-06,0.4408088953740517,False
-lake_tillery,Lake Tillery,2026-12-07,0.48637833053735224,False
-lake_tillery,Lake Tillery,2026-12-08,0.46207498120161017,False
-lake_tillery,Lake Tillery,2026-12-09,0.6882982050715626,True
+high_rock_lake,High Rock Lake,2026-05-02,0.4517032151860633,False
+high_rock_lake,High Rock Lake,2026-05-03,0.4284494606455235,False
+high_rock_lake,High Rock Lake,2026-05-04,0.4844230253058383,False
+high_rock_lake,High Rock Lake,2026-05-05,0.49643936463213645,False
+high_rock_lake,High Rock Lake,2026-05-06,0.4548575169394635,False
+high_rock_lake,High Rock Lake,2026-05-07,0.7147959807676231,True
+high_rock_lake,High Rock Lake,2026-05-08,0.45109417230742366,False
+high_rock_lake,High Rock Lake,2026-05-09,0.4218401823047748,False
+high_rock_lake,High Rock Lake,2026-05-10,0.4706121353455521,False
+high_rock_lake,High Rock Lake,2026-05-11,0.42712055747874605,False
+high_rock_lake,High Rock Lake,2026-05-12,0.41820755592039444,False
+high_rock_lake,High Rock Lake,2026-05-13,0.49250942775678447,False
+high_rock_lake,High Rock Lake,2026-05-14,0.4676967984219918,False
+high_rock_lake,High Rock Lake,2026-05-15,0.4373282053132785,False
+high_rock_lake,High Rock Lake,2026-05-16,0.49259818541034234,False
+high_rock_lake,High Rock Lake,2026-05-17,0.40244697107352156,False
+high_rock_lake,High Rock Lake,2026-05-18,0.39334659336811334,False
+high_rock_lake,High Rock Lake,2026-05-19,0.3864617732078595,False
+high_rock_lake,High Rock Lake,2026-05-20,0.37933723309794193,False
+high_rock_lake,High Rock Lake,2026-05-21,0.43724251703923156,False
+high_rock_lake,High Rock Lake,2026-05-22,0.4278420859091993,False
+high_rock_lake,High Rock Lake,2026-05-23,0.4688334680447071,False
+high_rock_lake,High Rock Lake,2026-05-24,0.37844130666029013,False
+high_rock_lake,High Rock Lake,2026-05-25,0.4562261148223277,False
+high_rock_lake,High Rock Lake,2026-05-26,0.38764947801459354,False
+high_rock_lake,High Rock Lake,2026-05-27,0.41910920297878196,False
+high_rock_lake,High Rock Lake,2026-05-28,0.48653728342654173,False
+high_rock_lake,High Rock Lake,2026-05-29,0.42130314968375077,False
+high_rock_lake,High Rock Lake,2026-05-30,0.45499041852920247,False
+high_rock_lake,High Rock Lake,2026-05-31,0.532362215506042,False
+high_rock_lake,High Rock Lake,2026-06-01,0.4034190593111136,False
+high_rock_lake,High Rock Lake,2026-06-02,0.4265069765513028,False
+high_rock_lake,High Rock Lake,2026-06-03,0.4134917078406901,False
+high_rock_lake,High Rock Lake,2026-06-04,0.4541172886020598,False
+high_rock_lake,High Rock Lake,2026-06-05,0.4023589918981704,False
+high_rock_lake,High Rock Lake,2026-06-06,0.40373063873553977,False
+high_rock_lake,High Rock Lake,2026-06-07,0.4123837605115965,False
+high_rock_lake,High Rock Lake,2026-06-08,0.4247112588664358,False
+high_rock_lake,High Rock Lake,2026-06-09,0.38115803480091137,False
+high_rock_lake,High Rock Lake,2026-06-10,0.4042054525664762,False
+high_rock_lake,High Rock Lake,2026-06-11,0.4380789975595397,False
+high_rock_lake,High Rock Lake,2026-06-12,0.6142387817268329,True
+high_rock_lake,High Rock Lake,2026-06-13,0.42213376000405506,False
+high_rock_lake,High Rock Lake,2026-06-14,0.45613543308759963,False
+high_rock_lake,High Rock Lake,2026-06-15,0.3990525149254542,False
+high_rock_lake,High Rock Lake,2026-06-16,0.3764995011790214,False
+high_rock_lake,High Rock Lake,2026-06-17,0.3998232115569331,False
+high_rock_lake,High Rock Lake,2026-06-18,0.5168242005548896,False
+high_rock_lake,High Rock Lake,2026-06-19,0.5127485995148521,False
+high_rock_lake,High Rock Lake,2026-06-20,0.3879308616498882,False
+high_rock_lake,High Rock Lake,2026-06-21,0.3969826702436045,False
+high_rock_lake,High Rock Lake,2026-06-22,0.41312971716997426,False
+high_rock_lake,High Rock Lake,2026-06-23,0.41134001700946254,False
+high_rock_lake,High Rock Lake,2026-06-24,0.38335284444923545,False
+high_rock_lake,High Rock Lake,2026-06-25,0.384221956827691,False
+high_rock_lake,High Rock Lake,2026-06-26,0.40820251946523334,False
+high_rock_lake,High Rock Lake,2026-06-27,0.38730608516759935,False
+high_rock_lake,High Rock Lake,2026-06-28,0.411327514254531,False
+high_rock_lake,High Rock Lake,2026-06-29,0.38554352939045994,False
+high_rock_lake,High Rock Lake,2026-06-30,0.443555097704926,False
+high_rock_lake,High Rock Lake,2026-07-01,0.40699113306675855,False
+high_rock_lake,High Rock Lake,2026-07-02,0.41424345236634125,False
+high_rock_lake,High Rock Lake,2026-07-03,0.41780444893864305,False
+high_rock_lake,High Rock Lake,2026-07-04,0.44382600109301856,False
+high_rock_lake,High Rock Lake,2026-07-05,0.5047628736088123,False
+high_rock_lake,High Rock Lake,2026-07-06,0.4537626413364285,False
+high_rock_lake,High Rock Lake,2026-07-07,0.4989496245253687,False
+high_rock_lake,High Rock Lake,2026-07-08,0.4256965617342454,False
+high_rock_lake,High Rock Lake,2026-07-09,0.41722254093850464,False
+high_rock_lake,High Rock Lake,2026-07-10,0.5504829047090319,False
+high_rock_lake,High Rock Lake,2026-07-11,0.4766580839667491,False
+high_rock_lake,High Rock Lake,2026-07-12,0.44090551990610316,False
+high_rock_lake,High Rock Lake,2026-07-13,0.6234449270755922,True
+high_rock_lake,High Rock Lake,2026-07-14,0.3817663720217916,False
+high_rock_lake,High Rock Lake,2026-07-15,0.39463341269811986,False
+high_rock_lake,High Rock Lake,2026-07-16,0.4326781270219332,False
+high_rock_lake,High Rock Lake,2026-07-17,0.5389422427056711,False
+high_rock_lake,High Rock Lake,2026-07-18,0.43955023618825506,False
+high_rock_lake,High Rock Lake,2026-07-19,0.4224280427333984,False
+high_rock_lake,High Rock Lake,2026-07-20,0.3924130034378738,False
+high_rock_lake,High Rock Lake,2026-07-21,0.4887544243203837,False
+high_rock_lake,High Rock Lake,2026-07-22,0.5269619964803971,False
+high_rock_lake,High Rock Lake,2026-07-23,0.4095956275950401,False
+high_rock_lake,High Rock Lake,2026-07-24,0.374950730190686,False
+high_rock_lake,High Rock Lake,2026-07-25,0.5255766835167379,False
+high_rock_lake,High Rock Lake,2026-07-26,0.3900518374101708,False
+high_rock_lake,High Rock Lake,2026-07-27,0.41229013281599347,False
+high_rock_lake,High Rock Lake,2026-07-28,0.5626059102982941,False
+high_rock_lake,High Rock Lake,2026-07-29,0.3924211105925653,False
+high_rock_lake,High Rock Lake,2026-07-30,0.38832744545436876,False
+high_rock_lake,High Rock Lake,2026-07-31,0.38261560174222714,False
+high_rock_lake,High Rock Lake,2026-08-01,0.4411905487653465,False
+high_rock_lake,High Rock Lake,2026-08-02,0.46578603739077,False
+high_rock_lake,High Rock Lake,2026-08-03,0.3995592690301344,False
+high_rock_lake,High Rock Lake,2026-08-04,0.5398613060731112,False
+high_rock_lake,High Rock Lake,2026-08-05,0.4221014384374507,False
+high_rock_lake,High Rock Lake,2026-08-06,0.38995600507381867,False
+high_rock_lake,High Rock Lake,2026-08-07,0.39371917466774803,False
+high_rock_lake,High Rock Lake,2026-08-08,0.40468341330596175,False
+high_rock_lake,High Rock Lake,2026-08-09,0.4006332432183373,False
+high_rock_lake,High Rock Lake,2026-08-10,0.37265658539893537,False
+high_rock_lake,High Rock Lake,2026-08-11,0.4208587066614756,False
+high_rock_lake,High Rock Lake,2026-08-12,0.4920692492565438,False
+high_rock_lake,High Rock Lake,2026-08-13,0.43866228760387405,False
+high_rock_lake,High Rock Lake,2026-08-14,0.5464599239131281,False
+high_rock_lake,High Rock Lake,2026-08-15,0.41507307849351593,False
+high_rock_lake,High Rock Lake,2026-08-16,0.46030560048815183,False
+high_rock_lake,High Rock Lake,2026-08-17,0.3952462637159038,False
+high_rock_lake,High Rock Lake,2026-08-18,0.4221566638199481,False
+high_rock_lake,High Rock Lake,2026-08-19,0.446983846435889,False
+high_rock_lake,High Rock Lake,2026-08-20,0.4931632948934247,False
+high_rock_lake,High Rock Lake,2026-08-21,0.650500194540898,True
+high_rock_lake,High Rock Lake,2026-08-22,0.45867531294809594,False
+high_rock_lake,High Rock Lake,2026-08-23,0.41862752245659085,False
+high_rock_lake,High Rock Lake,2026-08-24,0.37904084123296605,False
+high_rock_lake,High Rock Lake,2026-08-25,0.37781686467548015,False
+high_rock_lake,High Rock Lake,2026-08-26,0.4320407902319992,False
+high_rock_lake,High Rock Lake,2026-08-27,0.5300655777728261,False
+high_rock_lake,High Rock Lake,2026-08-28,0.3918793085538342,False
+high_rock_lake,High Rock Lake,2026-08-29,0.4057554770140894,False
+high_rock_lake,High Rock Lake,2026-08-30,0.38355719381312975,False
+high_rock_lake,High Rock Lake,2026-08-31,0.38803517747844657,False
+high_rock_lake,High Rock Lake,2026-09-01,0.40640090510511706,False
+high_rock_lake,High Rock Lake,2026-09-02,0.4315083109667165,False
+high_rock_lake,High Rock Lake,2026-09-03,0.4207109126822929,False
+high_rock_lake,High Rock Lake,2026-09-04,0.41246162922705804,False
+high_rock_lake,High Rock Lake,2026-09-05,0.4869370334825254,False
+high_rock_lake,High Rock Lake,2026-09-06,0.4063460526018531,False
+high_rock_lake,High Rock Lake,2026-09-07,0.38364522675293583,False
+high_rock_lake,High Rock Lake,2026-09-08,0.3985181186724277,False
+high_rock_lake,High Rock Lake,2026-09-09,0.38475965997444433,False
+high_rock_lake,High Rock Lake,2026-09-10,0.39080627106246096,False
+high_rock_lake,High Rock Lake,2026-09-11,0.4186220102856998,False
+high_rock_lake,High Rock Lake,2026-09-12,0.43045444808850064,False
+high_rock_lake,High Rock Lake,2026-09-13,0.40621118586647464,False
+high_rock_lake,High Rock Lake,2026-09-14,0.4039601731400429,False
+high_rock_lake,High Rock Lake,2026-09-15,0.3923718403589986,False
+high_rock_lake,High Rock Lake,2026-09-16,0.3890527639405136,False
+high_rock_lake,High Rock Lake,2026-09-17,0.39575553848650713,False
+high_rock_lake,High Rock Lake,2026-09-18,0.41226111969165863,False
+high_rock_lake,High Rock Lake,2026-09-19,0.40889901700280207,False
+high_rock_lake,High Rock Lake,2026-09-20,0.3881626831886722,False
+high_rock_lake,High Rock Lake,2026-09-21,0.4232264620928472,False
+high_rock_lake,High Rock Lake,2026-09-22,0.42595169368307384,False
+high_rock_lake,High Rock Lake,2026-09-23,0.5442159991488172,False
+high_rock_lake,High Rock Lake,2026-09-24,0.5377634796566929,False
+high_rock_lake,High Rock Lake,2026-09-25,0.40651106094583406,False
+high_rock_lake,High Rock Lake,2026-09-26,0.4338019834714589,False
+high_rock_lake,High Rock Lake,2026-09-27,0.4273309884341622,False
+high_rock_lake,High Rock Lake,2026-09-28,0.4107700098765628,False
+high_rock_lake,High Rock Lake,2026-09-29,0.4242617326906221,False
+high_rock_lake,High Rock Lake,2026-09-30,0.40704926295503974,False
+high_rock_lake,High Rock Lake,2026-10-01,0.3802564818034415,False
+high_rock_lake,High Rock Lake,2026-10-02,0.3810123162801379,False
+high_rock_lake,High Rock Lake,2026-10-03,0.6194578792958364,True
+high_rock_lake,High Rock Lake,2026-10-04,0.4698502443517231,False
+high_rock_lake,High Rock Lake,2026-10-05,0.3971694737742671,False
+high_rock_lake,High Rock Lake,2026-10-06,0.40466665075425473,False
+high_rock_lake,High Rock Lake,2026-10-07,0.41913280039598005,False
+high_rock_lake,High Rock Lake,2026-10-08,0.4032569294097647,False
+high_rock_lake,High Rock Lake,2026-10-09,0.400254708643706,False
+high_rock_lake,High Rock Lake,2026-10-10,0.4063588767872077,False
+high_rock_lake,High Rock Lake,2026-10-11,0.5622482037113963,False
+high_rock_lake,High Rock Lake,2026-10-12,0.4022547620265643,False
+high_rock_lake,High Rock Lake,2026-10-13,0.41381331809913297,False
+high_rock_lake,High Rock Lake,2026-10-14,0.3849614104888829,False
+high_rock_lake,High Rock Lake,2026-10-15,0.4039095009224853,False
+high_rock_lake,High Rock Lake,2026-10-16,0.47081929504601705,False
+high_rock_lake,High Rock Lake,2026-10-17,0.4843439432605766,False
+high_rock_lake,High Rock Lake,2026-10-18,0.46783185681713346,False
+high_rock_lake,High Rock Lake,2026-10-19,0.4454423825646108,False
+high_rock_lake,High Rock Lake,2026-10-20,0.4293335733128163,False
+high_rock_lake,High Rock Lake,2026-10-21,0.4112140471985592,False
+high_rock_lake,High Rock Lake,2026-10-22,0.4338419027672283,False
+high_rock_lake,High Rock Lake,2026-10-23,0.41356330471453157,False
+high_rock_lake,High Rock Lake,2026-10-24,0.42846107742849926,False
+high_rock_lake,High Rock Lake,2026-10-25,0.429955982693645,False
+high_rock_lake,High Rock Lake,2026-10-26,0.4476813766655383,False
+high_rock_lake,High Rock Lake,2026-10-27,0.4253308379970277,False
+high_rock_lake,High Rock Lake,2026-10-28,0.4171458380796388,False
+high_rock_lake,High Rock Lake,2026-10-29,0.41717759448617353,False
+high_rock_lake,High Rock Lake,2026-10-30,0.4882596389923077,False
+high_rock_lake,High Rock Lake,2026-10-31,0.4068507858486253,False
+high_rock_lake,High Rock Lake,2026-11-01,0.458746777287296,False
+high_rock_lake,High Rock Lake,2026-11-02,0.4270146508764341,False
+high_rock_lake,High Rock Lake,2026-11-03,0.414699518886831,False
+high_rock_lake,High Rock Lake,2026-11-04,0.4055275313281134,False
+high_rock_lake,High Rock Lake,2026-11-05,0.4271880563780242,False
+high_rock_lake,High Rock Lake,2026-11-06,0.46051901178083693,False
+high_rock_lake,High Rock Lake,2026-11-07,0.40846622307972225,False
+high_rock_lake,High Rock Lake,2026-11-08,0.4380794089693258,False
+high_rock_lake,High Rock Lake,2026-11-14,0.5469229405851107,False
+high_rock_lake,High Rock Lake,2026-11-15,0.5465680759829502,False
+high_rock_lake,High Rock Lake,2026-11-16,0.547871005688563,False
+high_rock_lake,High Rock Lake,2026-11-17,0.5231621783304216,False
+high_rock_lake,High Rock Lake,2026-11-18,0.5022881172682898,False
+high_rock_lake,High Rock Lake,2026-11-19,0.5138947522859134,False
+high_rock_lake,High Rock Lake,2026-11-20,0.4580968325880371,False
+high_rock_lake,High Rock Lake,2026-11-21,0.43773911766283996,False
+high_rock_lake,High Rock Lake,2026-11-22,0.5309290003330112,False
+high_rock_lake,High Rock Lake,2026-11-23,0.4050896628815625,False
+high_rock_lake,High Rock Lake,2026-11-24,0.49606660393665003,False
+high_rock_lake,High Rock Lake,2026-11-25,0.7204899446342389,True
+high_rock_lake,High Rock Lake,2026-11-26,0.6630954877641922,True
+high_rock_lake,High Rock Lake,2026-11-27,0.6235139279182628,True
+high_rock_lake,High Rock Lake,2026-11-28,0.4577937034755611,False
+high_rock_lake,High Rock Lake,2026-11-29,0.6113212659332293,True
+high_rock_lake,High Rock Lake,2026-11-30,0.5337519826051378,False
+high_rock_lake,High Rock Lake,2026-12-01,0.5168184737943469,False
+high_rock_lake,High Rock Lake,2026-12-02,0.5364687919662084,False
+high_rock_lake,High Rock Lake,2026-12-03,0.4928082682050483,False
+high_rock_lake,High Rock Lake,2026-12-04,0.5267017732011874,False
+high_rock_lake,High Rock Lake,2026-12-05,0.45179308848085137,False
+high_rock_lake,High Rock Lake,2026-12-06,0.502115798258678,False
+high_rock_lake,High Rock Lake,2026-12-07,0.5719055342299657,True
+high_rock_lake,High Rock Lake,2026-12-08,0.46761024012739144,False
+high_rock_lake,High Rock Lake,2026-12-09,0.5235918008788217,False
+high_rock_lake,High Rock Lake,2026-12-10,0.713620256987293,True
+lake_norman,Lake Norman,2026-05-02,0.43567060051638434,False
+lake_norman,Lake Norman,2026-05-03,0.43532700580655914,False
+lake_norman,Lake Norman,2026-05-04,0.46851123633950625,False
+lake_norman,Lake Norman,2026-05-05,0.4749842678158366,False
+lake_norman,Lake Norman,2026-05-06,0.45123019005643605,False
+lake_norman,Lake Norman,2026-05-07,0.6644547673657308,True
+lake_norman,Lake Norman,2026-05-08,0.42743577782498143,False
+lake_norman,Lake Norman,2026-05-09,0.41319645025546353,False
+lake_norman,Lake Norman,2026-05-10,0.4882744734474962,False
+lake_norman,Lake Norman,2026-05-11,0.4412597658609962,False
+lake_norman,Lake Norman,2026-05-12,0.4035285878992756,False
+lake_norman,Lake Norman,2026-05-13,0.46987592630911956,False
+lake_norman,Lake Norman,2026-05-14,0.457433684443829,False
+lake_norman,Lake Norman,2026-05-15,0.428662357881841,False
+lake_norman,Lake Norman,2026-05-16,0.45830249238005116,False
+lake_norman,Lake Norman,2026-05-17,0.41587199208263614,False
+lake_norman,Lake Norman,2026-05-18,0.3727615436061291,False
+lake_norman,Lake Norman,2026-05-19,0.3711490409621633,False
+lake_norman,Lake Norman,2026-05-20,0.3690784116305165,False
+lake_norman,Lake Norman,2026-05-21,0.4061289399005771,False
+lake_norman,Lake Norman,2026-05-22,0.422508764178909,False
+lake_norman,Lake Norman,2026-05-23,0.4211334054064071,False
+lake_norman,Lake Norman,2026-05-24,0.3877785597172425,False
+lake_norman,Lake Norman,2026-05-25,0.6875847278251558,True
+lake_norman,Lake Norman,2026-05-26,0.5109633393559375,False
+lake_norman,Lake Norman,2026-05-27,0.39507034962215437,False
+lake_norman,Lake Norman,2026-05-28,0.38476976214759717,False
+lake_norman,Lake Norman,2026-05-29,0.37280147560299426,False
+lake_norman,Lake Norman,2026-05-30,0.4654553031599999,False
+lake_norman,Lake Norman,2026-05-31,0.5023076323293296,False
+lake_norman,Lake Norman,2026-06-01,0.4202642453304748,False
+lake_norman,Lake Norman,2026-06-02,0.4144678448675234,False
+lake_norman,Lake Norman,2026-06-03,0.39906291507905833,False
+lake_norman,Lake Norman,2026-06-04,0.43908673460072906,False
+lake_norman,Lake Norman,2026-06-05,0.3921032221523017,False
+lake_norman,Lake Norman,2026-06-06,0.3829293329389788,False
+lake_norman,Lake Norman,2026-06-07,0.3998204685886955,False
+lake_norman,Lake Norman,2026-06-08,0.3703283685313443,False
+lake_norman,Lake Norman,2026-06-09,0.6237354774688071,True
+lake_norman,Lake Norman,2026-06-10,0.37983172429104917,False
+lake_norman,Lake Norman,2026-06-11,0.41795928809772925,False
+lake_norman,Lake Norman,2026-06-12,0.5805914253012483,False
+lake_norman,Lake Norman,2026-06-13,0.42370456949896995,False
+lake_norman,Lake Norman,2026-06-14,0.416087824847839,False
+lake_norman,Lake Norman,2026-06-15,0.3750368154257525,False
+lake_norman,Lake Norman,2026-06-16,0.3711647534309693,False
+lake_norman,Lake Norman,2026-06-17,0.39123232115455664,False
+lake_norman,Lake Norman,2026-06-18,0.49350325317331795,False
+lake_norman,Lake Norman,2026-06-19,0.43752884080137494,False
+lake_norman,Lake Norman,2026-06-20,0.380828012762126,False
+lake_norman,Lake Norman,2026-06-21,0.3881023385779113,False
+lake_norman,Lake Norman,2026-06-22,0.44267064026682207,False
+lake_norman,Lake Norman,2026-06-23,0.42188305067269416,False
+lake_norman,Lake Norman,2026-06-24,0.3789932442746957,False
+lake_norman,Lake Norman,2026-06-25,0.3773787315674044,False
+lake_norman,Lake Norman,2026-06-26,0.38826351593814723,False
+lake_norman,Lake Norman,2026-06-27,0.3957287038030081,False
+lake_norman,Lake Norman,2026-06-28,0.42422099099477284,False
+lake_norman,Lake Norman,2026-06-29,0.3691247191981228,False
+lake_norman,Lake Norman,2026-06-30,0.394520343906365,False
+lake_norman,Lake Norman,2026-07-01,0.4204473480778325,False
+lake_norman,Lake Norman,2026-07-02,0.4146063936019143,False
+lake_norman,Lake Norman,2026-07-03,0.42396891104942086,False
+lake_norman,Lake Norman,2026-07-04,0.44117022383460064,False
+lake_norman,Lake Norman,2026-07-05,0.4619225044990848,False
+lake_norman,Lake Norman,2026-07-06,0.40230993054345404,False
+lake_norman,Lake Norman,2026-07-07,0.4063500682292077,False
+lake_norman,Lake Norman,2026-07-08,0.473829556556848,False
+lake_norman,Lake Norman,2026-07-09,0.4362564014259083,False
+lake_norman,Lake Norman,2026-07-10,0.6152142600063456,True
+lake_norman,Lake Norman,2026-07-11,0.46528679581940263,False
+lake_norman,Lake Norman,2026-07-12,0.41207460762061826,False
+lake_norman,Lake Norman,2026-07-13,0.534467922700758,False
+lake_norman,Lake Norman,2026-07-14,0.3879427952496285,False
+lake_norman,Lake Norman,2026-07-15,0.3872956093717233,False
+lake_norman,Lake Norman,2026-07-16,0.4506837140112119,False
+lake_norman,Lake Norman,2026-07-17,0.5077009276203327,False
+lake_norman,Lake Norman,2026-07-18,0.4560409648960199,False
+lake_norman,Lake Norman,2026-07-19,0.38458377200005234,False
+lake_norman,Lake Norman,2026-07-20,0.42777802414670957,False
+lake_norman,Lake Norman,2026-07-21,0.5564607152267806,False
+lake_norman,Lake Norman,2026-07-22,0.48932220223984024,False
+lake_norman,Lake Norman,2026-07-23,0.39167877098519144,False
+lake_norman,Lake Norman,2026-07-24,0.37173215981176655,False
+lake_norman,Lake Norman,2026-07-25,0.45985328300319617,False
+lake_norman,Lake Norman,2026-07-26,0.3975154563304795,False
+lake_norman,Lake Norman,2026-07-27,0.4222542115451319,False
+lake_norman,Lake Norman,2026-07-28,0.46853592198844307,False
+lake_norman,Lake Norman,2026-07-29,0.3838832182785343,False
+lake_norman,Lake Norman,2026-07-30,0.37205150138916543,False
+lake_norman,Lake Norman,2026-07-31,0.38980961556818733,False
+lake_norman,Lake Norman,2026-08-01,0.3705091939838709,False
+lake_norman,Lake Norman,2026-08-02,0.44164814347816755,False
+lake_norman,Lake Norman,2026-08-03,0.3769906932049831,False
+lake_norman,Lake Norman,2026-08-04,0.41261376039101905,False
+lake_norman,Lake Norman,2026-08-05,0.42795876005362216,False
+lake_norman,Lake Norman,2026-08-06,0.38194332034428796,False
+lake_norman,Lake Norman,2026-08-07,0.3825477714581808,False
+lake_norman,Lake Norman,2026-08-08,0.3857035759861608,False
+lake_norman,Lake Norman,2026-08-09,0.3856799105212853,False
+lake_norman,Lake Norman,2026-08-10,0.3721622999597465,False
+lake_norman,Lake Norman,2026-08-11,0.3912428488382111,False
+lake_norman,Lake Norman,2026-08-12,0.41731749367352455,False
+lake_norman,Lake Norman,2026-08-13,0.4292146294721626,False
+lake_norman,Lake Norman,2026-08-14,0.47132159909620525,False
+lake_norman,Lake Norman,2026-08-15,0.4094366053216014,False
+lake_norman,Lake Norman,2026-08-16,0.4686257348685058,False
+lake_norman,Lake Norman,2026-08-17,0.4252627512151389,False
+lake_norman,Lake Norman,2026-08-18,0.4053129531480782,False
+lake_norman,Lake Norman,2026-08-19,0.4127468408257712,False
+lake_norman,Lake Norman,2026-08-20,0.482123451549791,False
+lake_norman,Lake Norman,2026-08-21,0.45147079366224885,False
+lake_norman,Lake Norman,2026-08-22,0.4188216925768103,False
+lake_norman,Lake Norman,2026-08-23,0.41018938752065714,False
+lake_norman,Lake Norman,2026-08-24,0.37256229746019764,False
+lake_norman,Lake Norman,2026-08-25,0.37170028452875004,False
+lake_norman,Lake Norman,2026-08-26,0.40745720934199686,False
+lake_norman,Lake Norman,2026-08-27,0.47281738336190615,False
+lake_norman,Lake Norman,2026-08-28,0.4062927511412919,False
+lake_norman,Lake Norman,2026-08-29,0.39358590953766603,False
+lake_norman,Lake Norman,2026-08-30,0.39319826253294826,False
+lake_norman,Lake Norman,2026-08-31,0.4217573604068662,False
+lake_norman,Lake Norman,2026-09-01,0.4321921828858109,False
+lake_norman,Lake Norman,2026-09-02,0.4659764523254293,False
+lake_norman,Lake Norman,2026-09-03,0.4094786551621435,False
+lake_norman,Lake Norman,2026-09-04,0.3991588273903754,False
+lake_norman,Lake Norman,2026-09-05,0.5427129137124141,False
+lake_norman,Lake Norman,2026-09-06,0.41801058341193653,False
+lake_norman,Lake Norman,2026-09-07,0.37623472397865765,False
+lake_norman,Lake Norman,2026-09-08,0.37599534535310214,False
+lake_norman,Lake Norman,2026-09-09,0.39058058702343484,False
+lake_norman,Lake Norman,2026-09-10,0.389941287094649,False
+lake_norman,Lake Norman,2026-09-11,0.4403836915936431,False
+lake_norman,Lake Norman,2026-09-12,0.4358226713589592,False
+lake_norman,Lake Norman,2026-09-13,0.3969809386670016,False
+lake_norman,Lake Norman,2026-09-14,0.4005405040558472,False
+lake_norman,Lake Norman,2026-09-15,0.38706967839830475,False
+lake_norman,Lake Norman,2026-09-16,0.37710619172805604,False
+lake_norman,Lake Norman,2026-09-17,0.40995900361303583,False
+lake_norman,Lake Norman,2026-09-18,0.4012725397713245,False
+lake_norman,Lake Norman,2026-09-19,0.3762777355796803,False
+lake_norman,Lake Norman,2026-09-20,0.3770403871500993,False
+lake_norman,Lake Norman,2026-09-21,0.3954373020054813,False
+lake_norman,Lake Norman,2026-09-22,0.5565567087807856,False
+lake_norman,Lake Norman,2026-09-23,0.6398473190525226,True
+lake_norman,Lake Norman,2026-09-24,0.5314649029979029,False
+lake_norman,Lake Norman,2026-09-25,0.40265482674512765,False
+lake_norman,Lake Norman,2026-09-26,0.4353371320453352,False
+lake_norman,Lake Norman,2026-09-27,0.4144305289322286,False
+lake_norman,Lake Norman,2026-09-28,0.4143734893199549,False
+lake_norman,Lake Norman,2026-09-29,0.4083768854612104,False
+lake_norman,Lake Norman,2026-09-30,0.4050913603469705,False
+lake_norman,Lake Norman,2026-10-01,0.3798009445982283,False
+lake_norman,Lake Norman,2026-10-02,0.3789707014961766,False
+lake_norman,Lake Norman,2026-10-03,0.5722457542731428,False
+lake_norman,Lake Norman,2026-10-04,0.4416340343817065,False
+lake_norman,Lake Norman,2026-10-05,0.3918717852627186,False
+lake_norman,Lake Norman,2026-10-06,0.3942249975782695,False
+lake_norman,Lake Norman,2026-10-07,0.4120639829919018,False
+lake_norman,Lake Norman,2026-10-08,0.3907229057323148,False
+lake_norman,Lake Norman,2026-10-09,0.3849481103877777,False
+lake_norman,Lake Norman,2026-10-10,0.4287369168666506,False
+lake_norman,Lake Norman,2026-10-11,0.5523555583139907,False
+lake_norman,Lake Norman,2026-10-12,0.38757574274707407,False
+lake_norman,Lake Norman,2026-10-13,0.40402273416195433,False
+lake_norman,Lake Norman,2026-10-14,0.3843390839823354,False
+lake_norman,Lake Norman,2026-10-15,0.3896331596644836,False
+lake_norman,Lake Norman,2026-10-16,0.45928785407794753,False
+lake_norman,Lake Norman,2026-10-17,0.4595505990957055,False
+lake_norman,Lake Norman,2026-10-18,0.46346988919234366,False
+lake_norman,Lake Norman,2026-10-19,0.45635330976170263,False
+lake_norman,Lake Norman,2026-10-20,0.4390663133595854,False
+lake_norman,Lake Norman,2026-10-21,0.41234392847189355,False
+lake_norman,Lake Norman,2026-10-22,0.4174512291503004,False
+lake_norman,Lake Norman,2026-10-23,0.4173275362092004,False
+lake_norman,Lake Norman,2026-10-24,0.44506523634686795,False
+lake_norman,Lake Norman,2026-10-25,0.4326897043867878,False
+lake_norman,Lake Norman,2026-10-26,0.4938229361223514,False
+lake_norman,Lake Norman,2026-10-27,0.4188300401860067,False
+lake_norman,Lake Norman,2026-10-28,0.4047831187170033,False
+lake_norman,Lake Norman,2026-10-29,0.40964412306669484,False
+lake_norman,Lake Norman,2026-10-30,0.4458289753666918,False
+lake_norman,Lake Norman,2026-10-31,0.41182515507498224,False
+lake_norman,Lake Norman,2026-11-01,0.6448970193535329,True
+lake_norman,Lake Norman,2026-11-02,0.40300184457334365,False
+lake_norman,Lake Norman,2026-11-03,0.40764154754055776,False
+lake_norman,Lake Norman,2026-11-04,0.4112990779744172,False
+lake_norman,Lake Norman,2026-11-05,0.40946098056364255,False
+lake_norman,Lake Norman,2026-11-06,0.420642543522533,False
+lake_norman,Lake Norman,2026-11-07,0.41247731120319436,False
+lake_norman,Lake Norman,2026-11-08,0.3953509201709744,False
+lake_norman,Lake Norman,2026-11-14,0.5443757863680961,False
+lake_norman,Lake Norman,2026-11-15,0.5257933767232427,False
+lake_norman,Lake Norman,2026-11-16,0.5134505352099789,False
+lake_norman,Lake Norman,2026-11-17,0.539242460645798,False
+lake_norman,Lake Norman,2026-11-18,0.49422216374038824,False
+lake_norman,Lake Norman,2026-11-19,0.4940638739438824,False
+lake_norman,Lake Norman,2026-11-20,0.45868876187155566,False
+lake_norman,Lake Norman,2026-11-21,0.4503076742745651,False
+lake_norman,Lake Norman,2026-11-22,0.4660167828428764,False
+lake_norman,Lake Norman,2026-11-23,0.42490741532560006,False
+lake_norman,Lake Norman,2026-11-24,0.5120089943161374,False
+lake_norman,Lake Norman,2026-11-25,0.7091602525929724,True
+lake_norman,Lake Norman,2026-11-26,0.619631086859531,True
+lake_norman,Lake Norman,2026-11-27,0.5995588188606394,True
+lake_norman,Lake Norman,2026-11-28,0.45429834500461413,False
+lake_norman,Lake Norman,2026-11-29,0.5926531858059502,True
+lake_norman,Lake Norman,2026-11-30,0.5467368477612223,False
+lake_norman,Lake Norman,2026-12-01,0.5144420610010358,False
+lake_norman,Lake Norman,2026-12-02,0.5547058134423177,False
+lake_norman,Lake Norman,2026-12-03,0.4936916586098103,False
+lake_norman,Lake Norman,2026-12-04,0.48400028607979434,False
+lake_norman,Lake Norman,2026-12-05,0.4921299926257329,False
+lake_norman,Lake Norman,2026-12-06,0.4757346304962327,False
+lake_norman,Lake Norman,2026-12-07,0.5130142602894051,False
+lake_norman,Lake Norman,2026-12-08,0.4526218150082253,False
+lake_norman,Lake Norman,2026-12-09,0.5058750185241362,False
+lake_norman,Lake Norman,2026-12-10,0.6560443677103303,True
+lake_tillery,Lake Tillery,2026-05-02,0.48256086477356297,False
+lake_tillery,Lake Tillery,2026-05-03,0.4332282732807723,False
+lake_tillery,Lake Tillery,2026-05-04,0.4519944414451359,False
+lake_tillery,Lake Tillery,2026-05-05,0.43083758707135356,False
+lake_tillery,Lake Tillery,2026-05-06,0.43611137121813986,False
+lake_tillery,Lake Tillery,2026-05-07,0.6305567993458991,True
+lake_tillery,Lake Tillery,2026-05-08,0.45719432528894927,False
+lake_tillery,Lake Tillery,2026-05-09,0.427337538484199,False
+lake_tillery,Lake Tillery,2026-05-10,0.451022376220291,False
+lake_tillery,Lake Tillery,2026-05-11,0.41796214304551743,False
+lake_tillery,Lake Tillery,2026-05-12,0.4046100836943242,False
+lake_tillery,Lake Tillery,2026-05-13,0.45265840113191713,False
+lake_tillery,Lake Tillery,2026-05-14,0.4512279837130647,False
+lake_tillery,Lake Tillery,2026-05-15,0.4434268051511431,False
+lake_tillery,Lake Tillery,2026-05-16,0.47284442513433017,False
+lake_tillery,Lake Tillery,2026-05-17,0.4117059645319626,False
+lake_tillery,Lake Tillery,2026-05-18,0.3785191729135279,False
+lake_tillery,Lake Tillery,2026-05-19,0.3768763164362761,False
+lake_tillery,Lake Tillery,2026-05-20,0.3762583154582709,False
+lake_tillery,Lake Tillery,2026-05-21,0.40333236874653083,False
+lake_tillery,Lake Tillery,2026-05-22,0.4553080583936284,False
+lake_tillery,Lake Tillery,2026-05-23,0.4192699968664384,False
+lake_tillery,Lake Tillery,2026-05-24,0.3703749697144537,False
+lake_tillery,Lake Tillery,2026-05-25,0.41914431290486026,False
+lake_tillery,Lake Tillery,2026-05-26,0.39977022127865275,False
+lake_tillery,Lake Tillery,2026-05-27,0.39195339053322287,False
+lake_tillery,Lake Tillery,2026-05-28,0.3792859392220432,False
+lake_tillery,Lake Tillery,2026-05-29,0.4216944178141145,False
+lake_tillery,Lake Tillery,2026-05-30,0.4806647456709513,False
+lake_tillery,Lake Tillery,2026-05-31,0.5315571531772896,False
+lake_tillery,Lake Tillery,2026-06-01,0.42663365285063604,False
+lake_tillery,Lake Tillery,2026-06-02,0.41714406874932086,False
+lake_tillery,Lake Tillery,2026-06-03,0.4022038056583035,False
+lake_tillery,Lake Tillery,2026-06-04,0.4909406644407624,False
+lake_tillery,Lake Tillery,2026-06-05,0.4125819720809043,False
+lake_tillery,Lake Tillery,2026-06-06,0.38522768858556583,False
+lake_tillery,Lake Tillery,2026-06-07,0.39807327703562867,False
+lake_tillery,Lake Tillery,2026-06-08,0.5609269122357072,False
+lake_tillery,Lake Tillery,2026-06-09,0.3732437445780462,False
+lake_tillery,Lake Tillery,2026-06-10,0.4003316798783074,False
+lake_tillery,Lake Tillery,2026-06-11,0.4146828814002637,False
+lake_tillery,Lake Tillery,2026-06-12,0.5021599551593734,False
+lake_tillery,Lake Tillery,2026-06-13,0.4161603783930166,False
+lake_tillery,Lake Tillery,2026-06-14,0.40946477463356645,False
+lake_tillery,Lake Tillery,2026-06-15,0.3796656386863676,False
+lake_tillery,Lake Tillery,2026-06-16,0.37002381744448987,False
+lake_tillery,Lake Tillery,2026-06-17,0.38871948392782935,False
+lake_tillery,Lake Tillery,2026-06-18,0.5257012462039056,False
+lake_tillery,Lake Tillery,2026-06-19,0.5023520217978553,False
+lake_tillery,Lake Tillery,2026-06-20,0.3798618582537905,False
+lake_tillery,Lake Tillery,2026-06-21,0.39970435335622917,False
+lake_tillery,Lake Tillery,2026-06-22,0.398904176736249,False
+lake_tillery,Lake Tillery,2026-06-23,0.5074285006533017,False
+lake_tillery,Lake Tillery,2026-06-24,0.37978771423401586,False
+lake_tillery,Lake Tillery,2026-06-25,0.3891154556402747,False
+lake_tillery,Lake Tillery,2026-06-26,0.38985652890362527,False
+lake_tillery,Lake Tillery,2026-06-27,0.389803505600443,False
+lake_tillery,Lake Tillery,2026-06-28,0.41178837990087874,False
+lake_tillery,Lake Tillery,2026-06-29,0.37192890669739437,False
+lake_tillery,Lake Tillery,2026-06-30,0.4141718301815808,False
+lake_tillery,Lake Tillery,2026-07-01,0.38673257518968446,False
+lake_tillery,Lake Tillery,2026-07-02,0.39795312038673963,False
+lake_tillery,Lake Tillery,2026-07-03,0.3967928950600445,False
+lake_tillery,Lake Tillery,2026-07-04,0.4249097725556442,False
+lake_tillery,Lake Tillery,2026-07-05,0.4523905515524589,False
+lake_tillery,Lake Tillery,2026-07-06,0.48397112133446674,False
+lake_tillery,Lake Tillery,2026-07-07,0.40210968475394043,False
+lake_tillery,Lake Tillery,2026-07-08,0.4170923410666789,False
+lake_tillery,Lake Tillery,2026-07-09,0.39590193449034206,False
+lake_tillery,Lake Tillery,2026-07-10,0.49134947064221834,False
+lake_tillery,Lake Tillery,2026-07-11,0.5701581540513249,True
+lake_tillery,Lake Tillery,2026-07-12,0.48472949176692876,False
+lake_tillery,Lake Tillery,2026-07-13,0.41457818092227505,False
+lake_tillery,Lake Tillery,2026-07-14,0.37274877883673174,False
+lake_tillery,Lake Tillery,2026-07-15,0.4262553925906855,False
+lake_tillery,Lake Tillery,2026-07-16,0.415081705424973,False
+lake_tillery,Lake Tillery,2026-07-17,0.46975694467069434,False
+lake_tillery,Lake Tillery,2026-07-18,0.42871002263597985,False
+lake_tillery,Lake Tillery,2026-07-19,0.3899462807730214,False
+lake_tillery,Lake Tillery,2026-07-20,0.3983269434793886,False
+lake_tillery,Lake Tillery,2026-07-21,0.5069267303708321,False
+lake_tillery,Lake Tillery,2026-07-22,0.4845434868730176,False
+lake_tillery,Lake Tillery,2026-07-23,0.434073290055067,False
+lake_tillery,Lake Tillery,2026-07-24,0.3729306889027764,False
+lake_tillery,Lake Tillery,2026-07-25,0.4526921165644486,False
+lake_tillery,Lake Tillery,2026-07-26,0.3860635758388373,False
+lake_tillery,Lake Tillery,2026-07-27,0.40317407480783896,False
+lake_tillery,Lake Tillery,2026-07-28,0.4031071681405397,False
+lake_tillery,Lake Tillery,2026-07-29,0.37865648391325235,False
+lake_tillery,Lake Tillery,2026-07-30,0.3791999147919719,False
+lake_tillery,Lake Tillery,2026-07-31,0.37213403894063474,False
+lake_tillery,Lake Tillery,2026-08-01,0.48695374576508205,False
+lake_tillery,Lake Tillery,2026-08-02,0.457384625616591,False
+lake_tillery,Lake Tillery,2026-08-03,0.3989465734937213,False
+lake_tillery,Lake Tillery,2026-08-04,0.5907320449883464,True
+lake_tillery,Lake Tillery,2026-08-05,0.3975752555740179,False
+lake_tillery,Lake Tillery,2026-08-06,0.40022157928815294,False
+lake_tillery,Lake Tillery,2026-08-07,0.37247297233270876,False
+lake_tillery,Lake Tillery,2026-08-08,0.38343192611958793,False
+lake_tillery,Lake Tillery,2026-08-09,0.3765880677386523,False
+lake_tillery,Lake Tillery,2026-08-10,0.37382957283081386,False
+lake_tillery,Lake Tillery,2026-08-11,0.38467201584993144,False
+lake_tillery,Lake Tillery,2026-08-12,0.4537612564427238,False
+lake_tillery,Lake Tillery,2026-08-13,0.44834948291388727,False
+lake_tillery,Lake Tillery,2026-08-14,0.5082355884066723,False
+lake_tillery,Lake Tillery,2026-08-15,0.41745952870700564,False
+lake_tillery,Lake Tillery,2026-08-16,0.48280237488497874,False
+lake_tillery,Lake Tillery,2026-08-17,0.4165930005011416,False
+lake_tillery,Lake Tillery,2026-08-18,0.43870621846577834,False
+lake_tillery,Lake Tillery,2026-08-19,0.4540783730427192,False
+lake_tillery,Lake Tillery,2026-08-20,0.5467745683545768,False
+lake_tillery,Lake Tillery,2026-08-21,0.6350336260618733,True
+lake_tillery,Lake Tillery,2026-08-22,0.40844010621635335,False
+lake_tillery,Lake Tillery,2026-08-23,0.40183121139650585,False
+lake_tillery,Lake Tillery,2026-08-24,0.37311872025059273,False
+lake_tillery,Lake Tillery,2026-08-25,0.37385855875063423,False
+lake_tillery,Lake Tillery,2026-08-26,0.44149484839451614,False
+lake_tillery,Lake Tillery,2026-08-27,0.5136611665806696,False
+lake_tillery,Lake Tillery,2026-08-28,0.38319020993646596,False
+lake_tillery,Lake Tillery,2026-08-29,0.46737084568207393,False
+lake_tillery,Lake Tillery,2026-08-30,0.3824094621618862,False
+lake_tillery,Lake Tillery,2026-08-31,0.38066101317337964,False
+lake_tillery,Lake Tillery,2026-09-01,0.38359114804109046,False
+lake_tillery,Lake Tillery,2026-09-02,0.4625700115452005,False
+lake_tillery,Lake Tillery,2026-09-03,0.39192649007656893,False
+lake_tillery,Lake Tillery,2026-09-04,0.3929399390086015,False
+lake_tillery,Lake Tillery,2026-09-05,0.44524791562367627,False
+lake_tillery,Lake Tillery,2026-09-06,0.38080679148053237,False
+lake_tillery,Lake Tillery,2026-09-07,0.3852159200248757,False
+lake_tillery,Lake Tillery,2026-09-08,0.3785445809224084,False
+lake_tillery,Lake Tillery,2026-09-09,0.3825306256190516,False
+lake_tillery,Lake Tillery,2026-09-10,0.3977468401417143,False
+lake_tillery,Lake Tillery,2026-09-11,0.4208177883332344,False
+lake_tillery,Lake Tillery,2026-09-12,0.46017296486565784,False
+lake_tillery,Lake Tillery,2026-09-13,0.49373584907897733,False
+lake_tillery,Lake Tillery,2026-09-14,0.3817176982538281,False
+lake_tillery,Lake Tillery,2026-09-15,0.4095503006959121,False
+lake_tillery,Lake Tillery,2026-09-16,0.3746890400604067,False
+lake_tillery,Lake Tillery,2026-09-17,0.390643821227409,False
+lake_tillery,Lake Tillery,2026-09-18,0.4078602307886684,False
+lake_tillery,Lake Tillery,2026-09-19,0.3757417440574099,False
+lake_tillery,Lake Tillery,2026-09-20,0.3993751034219423,False
+lake_tillery,Lake Tillery,2026-09-21,0.3753369772007905,False
+lake_tillery,Lake Tillery,2026-09-22,0.42079163271163883,False
+lake_tillery,Lake Tillery,2026-09-23,0.6654188972329541,True
+lake_tillery,Lake Tillery,2026-09-24,0.49316038291629216,False
+lake_tillery,Lake Tillery,2026-09-25,0.409218043310449,False
+lake_tillery,Lake Tillery,2026-09-26,0.42903001618544584,False
+lake_tillery,Lake Tillery,2026-09-27,0.5187712604263717,False
+lake_tillery,Lake Tillery,2026-09-28,0.43170541070790364,False
+lake_tillery,Lake Tillery,2026-09-29,0.40869968201533297,False
+lake_tillery,Lake Tillery,2026-09-30,0.3959650215449964,False
+lake_tillery,Lake Tillery,2026-10-01,0.38135335760551403,False
+lake_tillery,Lake Tillery,2026-10-02,0.40311421020971133,False
+lake_tillery,Lake Tillery,2026-10-03,0.5155201532902834,False
+lake_tillery,Lake Tillery,2026-10-04,0.4671431479044082,False
+lake_tillery,Lake Tillery,2026-10-05,0.3996950108330278,False
+lake_tillery,Lake Tillery,2026-10-06,0.4011439023009543,False
+lake_tillery,Lake Tillery,2026-10-07,0.43386745045708536,False
+lake_tillery,Lake Tillery,2026-10-08,0.4079756279943523,False
+lake_tillery,Lake Tillery,2026-10-09,0.3961256220360459,False
+lake_tillery,Lake Tillery,2026-10-10,0.4326592217515594,False
+lake_tillery,Lake Tillery,2026-10-11,0.5330642700569252,False
+lake_tillery,Lake Tillery,2026-10-12,0.39453075437429985,False
+lake_tillery,Lake Tillery,2026-10-13,0.4100714922203532,False
+lake_tillery,Lake Tillery,2026-10-14,0.3887477610270786,False
+lake_tillery,Lake Tillery,2026-10-15,0.3909461450633099,False
+lake_tillery,Lake Tillery,2026-10-16,0.46645268188847344,False
+lake_tillery,Lake Tillery,2026-10-17,0.47689105369316587,False
+lake_tillery,Lake Tillery,2026-10-18,0.46141765148051617,False
+lake_tillery,Lake Tillery,2026-10-19,0.45231437981909256,False
+lake_tillery,Lake Tillery,2026-10-20,0.43870217698687614,False
+lake_tillery,Lake Tillery,2026-10-21,0.4167429735651263,False
+lake_tillery,Lake Tillery,2026-10-22,0.45935546077621975,False
+lake_tillery,Lake Tillery,2026-10-23,0.4204475795900894,False
+lake_tillery,Lake Tillery,2026-10-24,0.4291054044104938,False
+lake_tillery,Lake Tillery,2026-10-25,0.41910259217745643,False
+lake_tillery,Lake Tillery,2026-10-26,0.45551586110909037,False
+lake_tillery,Lake Tillery,2026-10-27,0.4253481333284031,False
+lake_tillery,Lake Tillery,2026-10-28,0.4144705270660165,False
+lake_tillery,Lake Tillery,2026-10-29,0.41553824991761784,False
+lake_tillery,Lake Tillery,2026-10-30,0.43594940756644784,False
+lake_tillery,Lake Tillery,2026-10-31,0.4156230495044708,False
+lake_tillery,Lake Tillery,2026-11-01,0.6926882780100974,True
+lake_tillery,Lake Tillery,2026-11-02,0.4145055855490165,False
+lake_tillery,Lake Tillery,2026-11-03,0.4148143390076938,False
+lake_tillery,Lake Tillery,2026-11-04,0.4015400912660733,False
+lake_tillery,Lake Tillery,2026-11-05,0.4200188846584212,False
+lake_tillery,Lake Tillery,2026-11-06,0.4858444294827974,False
+lake_tillery,Lake Tillery,2026-11-07,0.40788949553487663,False
+lake_tillery,Lake Tillery,2026-11-08,0.43524065359135006,False
+lake_tillery,Lake Tillery,2026-11-14,0.5521525713000021,False
+lake_tillery,Lake Tillery,2026-11-15,0.589928392292778,True
+lake_tillery,Lake Tillery,2026-11-16,0.5125782485830578,False
+lake_tillery,Lake Tillery,2026-11-17,0.5179674692707523,False
+lake_tillery,Lake Tillery,2026-11-18,0.5064616408110036,False
+lake_tillery,Lake Tillery,2026-11-19,0.5071033977570061,False
+lake_tillery,Lake Tillery,2026-11-20,0.45647181190062414,False
+lake_tillery,Lake Tillery,2026-11-21,0.4341531586462357,False
+lake_tillery,Lake Tillery,2026-11-22,0.46487772669033206,False
+lake_tillery,Lake Tillery,2026-11-23,0.4074393606259339,False
+lake_tillery,Lake Tillery,2026-11-24,0.48633147324446024,False
+lake_tillery,Lake Tillery,2026-11-25,0.718858450074693,True
+lake_tillery,Lake Tillery,2026-11-26,0.6379728689895752,True
+lake_tillery,Lake Tillery,2026-11-27,0.5999923558665566,True
+lake_tillery,Lake Tillery,2026-11-28,0.48582667777921756,False
+lake_tillery,Lake Tillery,2026-11-29,0.5299065806409998,False
+lake_tillery,Lake Tillery,2026-11-30,0.5315182071709247,False
+lake_tillery,Lake Tillery,2026-12-01,0.5076944628460355,False
+lake_tillery,Lake Tillery,2026-12-02,0.5319504825482638,False
+lake_tillery,Lake Tillery,2026-12-03,0.5175582549825837,False
+lake_tillery,Lake Tillery,2026-12-04,0.4948353308157113,False
+lake_tillery,Lake Tillery,2026-12-05,0.40596852427245034,False
+lake_tillery,Lake Tillery,2026-12-06,0.45967712024203283,False
+lake_tillery,Lake Tillery,2026-12-07,0.47637001421520364,False
+lake_tillery,Lake Tillery,2026-12-08,0.46637204527785736,False
+lake_tillery,Lake Tillery,2026-12-09,0.5217999289880407,False
+lake_tillery,Lake Tillery,2026-12-10,0.6533239638470388,True
