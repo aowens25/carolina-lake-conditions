@@ -1,0 +1,72 @@
+{
+  "source_system": "open_meteo",
+  "lake_slug": "lake_norman",
+  "lake_name": "Lake Norman",
+  "latitude": 35.481,
+  "longitude": -80.889,
+  "api_url": "https://api.open-meteo.com/v1/forecast?latitude=35.481&longitude=-80.889&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum%2Cwindspeed_10m_max&timezone=America%2FNew_York&temperature_unit=fahrenheit&windspeed_unit=mph&precipitation_unit=inch",
+  "ingested_at_utc": "2026-12-05T19:42:37.265918+00:00",
+  "raw_payload": {
+    "latitude": 35.47001,
+    "longitude": -80.87589,
+    "generationtime_ms": 0.14579296112060547,
+    "utc_offset_seconds": -18000,
+    "timezone": "America/New_York",
+    "timezone_abbreviation": "GMT-5",
+    "elevation": 253.0,
+    "daily_units": {
+      "time": "iso8601",
+      "temperature_2m_max": "\u00b0F",
+      "temperature_2m_min": "\u00b0F",
+      "precipitation_sum": "inch",
+      "windspeed_10m_max": "mp/h"
+    },
+    "daily": {
+      "time": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "temperature_2m_max": [
+        66.3,
+        67.5,
+        67.7,
+        58.0,
+        53.2,
+        45.0,
+        50.1
+      ],
+      "temperature_2m_min": [
+        57.5,
+        55.2,
+        47.5,
+        43.7,
+        43.9,
+        42.0,
+        36.2
+      ],
+      "precipitation_sum": [
+        0.157,
+        0.071,
+        0.061,
+        0.0,
+        0.035,
+        0.752,
+        0.079
+      ],
+      "windspeed_10m_max": [
+        4.7,
+        20.4,
+        18.4,
+        7.4,
+        6.5,
+        8.5,
+        16.0
+      ]
+    }
+  }
+}
