@@ -1,0 +1,72 @@
+{
+  "source_system": "open_meteo",
+  "lake_slug": "high_rock_lake",
+  "lake_name": "High Rock Lake",
+  "latitude": 35.5873,
+  "longitude": -80.2537,
+  "api_url": "https://api.open-meteo.com/v1/forecast?latitude=35.5873&longitude=-80.2537&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum%2Cwindspeed_10m_max&timezone=America%2FNew_York&temperature_unit=fahrenheit&windspeed_unit=mph&precipitation_unit=inch",
+  "ingested_at_utc": "2026-12-15T09:11:13.215579+00:00",
+  "raw_payload": {
+    "latitude": 35.59314,
+    "longitude": -80.24154,
+    "generationtime_ms": 0.2396106719970703,
+    "utc_offset_seconds": -18000,
+    "timezone": "America/New_York",
+    "timezone_abbreviation": "GMT-5",
+    "elevation": 225.0,
+    "daily_units": {
+      "time": "iso8601",
+      "temperature_2m_max": "\u00b0F",
+      "temperature_2m_min": "\u00b0F",
+      "precipitation_sum": "inch",
+      "windspeed_10m_max": "mp/h"
+    },
+    "daily": {
+      "time": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21"
+      ],
+      "temperature_2m_max": [
+        64.8,
+        42.6,
+        48.2,
+        49.5,
+        46.3,
+        50.7,
+        56.3
+      ],
+      "temperature_2m_min": [
+        37.6,
+        31.9,
+        29.2,
+        33.1,
+        32.6,
+        32.1,
+        38.0
+      ],
+      "precipitation_sum": [
+        0.028,
+        0.0,
+        0.0,
+        0.0,
+        0.059,
+        0.0,
+        0.0
+      ],
+      "windspeed_10m_max": [
+        14.4,
+        11.9,
+        10.8,
+        5.6,
+        7.9,
+        8.8,
+        9.9
+      ]
+    }
+  }
+}
