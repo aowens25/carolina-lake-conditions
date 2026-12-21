@@ -1,0 +1,72 @@
+{
+  "source_system": "open_meteo",
+  "lake_slug": "lake_tillery",
+  "lake_name": "Lake Tillery",
+  "latitude": 35.2271,
+  "longitude": -80.0734,
+  "api_url": "https://api.open-meteo.com/v1/forecast?latitude=35.2271&longitude=-80.0734&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum%2Cwindspeed_10m_max&timezone=America%2FNew_York&temperature_unit=fahrenheit&windspeed_unit=mph&precipitation_unit=inch",
+  "ingested_at_utc": "2026-12-21T20:36:59.284064+00:00",
+  "raw_payload": {
+    "latitude": 35.235188,
+    "longitude": -80.056114,
+    "generationtime_ms": 0.4024505615234375,
+    "utc_offset_seconds": -18000,
+    "timezone": "America/New_York",
+    "timezone_abbreviation": "GMT-5",
+    "elevation": 83.0,
+    "daily_units": {
+      "time": "iso8601",
+      "temperature_2m_max": "\u00b0F",
+      "temperature_2m_min": "\u00b0F",
+      "precipitation_sum": "inch",
+      "windspeed_10m_max": "mp/h"
+    },
+    "daily": {
+      "time": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "temperature_2m_max": [
+        63.7,
+        64.8,
+        67.1,
+        68.8,
+        46.3,
+        54.2,
+        59.6
+      ],
+      "temperature_2m_min": [
+        31.4,
+        36.1,
+        52.5,
+        39.4,
+        31.1,
+        33.9,
+        35.2
+      ],
+      "precipitation_sum": [
+        0.0,
+        0.055,
+        1.469,
+        1.921,
+        0.012,
+        0.0,
+        0.0
+      ],
+      "windspeed_10m_max": [
+        5.5,
+        6.6,
+        17.5,
+        18.5,
+        13.7,
+        9.1,
+        3.6
+      ]
+    }
+  }
+}
