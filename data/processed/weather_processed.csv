@@ -552,6 +552,13 @@ high_rock_lake,High Rock Lake,2026-12-31,48.3,28.8,0.0,5.3,open_meteo,2026-12-28
 high_rock_lake,High Rock Lake,2027-01-01,50.3,31.1,0.0,7.4,open_meteo,2026-12-28T21:50:01.263882+00:00,high_rock_lake_weather_open_meteo_20261228_215001.json
 high_rock_lake,High Rock Lake,2027-01-02,49.2,37.0,0.094,7.0,open_meteo,2026-12-28T21:50:01.263882+00:00,high_rock_lake_weather_open_meteo_20261228_215001.json
 high_rock_lake,High Rock Lake,2027-01-03,49.4,31.7,0.0,5.4,open_meteo,2026-12-28T21:50:01.263882+00:00,high_rock_lake_weather_open_meteo_20261228_215001.json
+high_rock_lake,High Rock Lake,2026-12-29,48.0,30.2,0.0,10.0,open_meteo,2026-12-29T19:25:32.367977+00:00,high_rock_lake_weather_open_meteo_20261229_192532.json
+high_rock_lake,High Rock Lake,2026-12-30,45.8,32.2,0.0,9.5,open_meteo,2026-12-29T19:25:32.367977+00:00,high_rock_lake_weather_open_meteo_20261229_192532.json
+high_rock_lake,High Rock Lake,2026-12-31,47.3,29.0,0.0,5.5,open_meteo,2026-12-29T19:25:32.367977+00:00,high_rock_lake_weather_open_meteo_20261229_192532.json
+high_rock_lake,High Rock Lake,2027-01-01,48.5,30.7,0.0,6.3,open_meteo,2026-12-29T19:25:32.367977+00:00,high_rock_lake_weather_open_meteo_20261229_192532.json
+high_rock_lake,High Rock Lake,2027-01-02,58.5,35.8,0.008,8.9,open_meteo,2026-12-29T19:25:32.367977+00:00,high_rock_lake_weather_open_meteo_20261229_192532.json
+high_rock_lake,High Rock Lake,2027-01-03,49.7,34.4,0.0,7.4,open_meteo,2026-12-29T19:25:32.367977+00:00,high_rock_lake_weather_open_meteo_20261229_192532.json
+high_rock_lake,High Rock Lake,2027-01-04,48.0,33.9,0.0,4.1,open_meteo,2026-12-29T19:25:32.367977+00:00,high_rock_lake_weather_open_meteo_20261229_192532.json
 lake_norman,Lake Norman,2026-05-02,61.6,52.8,0.0,9.6,open_meteo,2026-05-03T01:17:35.716253+00:00,lake_norman_weather_open_meteo_20260503_011735.json
 lake_norman,Lake Norman,2026-05-03,69.1,41.3,0.0,7.7,open_meteo,2026-05-03T01:17:35.716253+00:00,lake_norman_weather_open_meteo_20260503_011735.json
 lake_norman,Lake Norman,2026-05-04,77.6,45.0,0.0,10.3,open_meteo,2026-05-03T01:17:35.716253+00:00,lake_norman_weather_open_meteo_20260503_011735.json
@@ -1105,6 +1112,13 @@ lake_norman,Lake Norman,2026-12-31,48.7,30.2,0.0,4.0,open_meteo,2026-12-28T21:50
 lake_norman,Lake Norman,2027-01-01,50.1,31.8,0.0,7.8,open_meteo,2026-12-28T21:50:01.202289+00:00,lake_norman_weather_open_meteo_20261228_215001.json
 lake_norman,Lake Norman,2027-01-02,53.2,38.1,0.0,7.4,open_meteo,2026-12-28T21:50:01.202289+00:00,lake_norman_weather_open_meteo_20261228_215001.json
 lake_norman,Lake Norman,2027-01-03,49.5,35.0,0.0,6.3,open_meteo,2026-12-28T21:50:01.202289+00:00,lake_norman_weather_open_meteo_20261228_215001.json
+lake_norman,Lake Norman,2026-12-29,47.1,30.1,0.0,11.7,open_meteo,2026-12-29T19:25:32.334517+00:00,lake_norman_weather_open_meteo_20261229_192532.json
+lake_norman,Lake Norman,2026-12-30,46.6,32.2,0.0,9.6,open_meteo,2026-12-29T19:25:32.334517+00:00,lake_norman_weather_open_meteo_20261229_192532.json
+lake_norman,Lake Norman,2026-12-31,48.1,29.7,0.0,4.8,open_meteo,2026-12-29T19:25:32.334517+00:00,lake_norman_weather_open_meteo_20261229_192532.json
+lake_norman,Lake Norman,2027-01-01,48.5,31.7,0.0,6.5,open_meteo,2026-12-29T19:25:32.334517+00:00,lake_norman_weather_open_meteo_20261229_192532.json
+lake_norman,Lake Norman,2027-01-02,60.6,36.1,0.004,7.5,open_meteo,2026-12-29T19:25:32.334517+00:00,lake_norman_weather_open_meteo_20261229_192532.json
+lake_norman,Lake Norman,2027-01-03,50.1,37.2,0.0,6.1,open_meteo,2026-12-29T19:25:32.334517+00:00,lake_norman_weather_open_meteo_20261229_192532.json
+lake_norman,Lake Norman,2027-01-04,49.5,35.3,0.0,4.9,open_meteo,2026-12-29T19:25:32.334517+00:00,lake_norman_weather_open_meteo_20261229_192532.json
 lake_tillery,Lake Tillery,2026-05-02,62.0,51.8,0.087,8.5,open_meteo,2026-05-03T01:17:36.224302+00:00,lake_tillery_weather_open_meteo_20260503_011736.json
 lake_tillery,Lake Tillery,2026-05-03,70.4,43.7,0.0,8.1,open_meteo,2026-05-03T01:17:36.224302+00:00,lake_tillery_weather_open_meteo_20260503_011736.json
 lake_tillery,Lake Tillery,2026-05-04,80.0,48.0,0.0,10.5,open_meteo,2026-05-03T01:17:36.224302+00:00,lake_tillery_weather_open_meteo_20260503_011736.json
@@ -1658,3 +1672,10 @@ lake_tillery,Lake Tillery,2026-12-31,50.6,29.9,0.0,5.4,open_meteo,2026-12-28T21:
 lake_tillery,Lake Tillery,2027-01-01,52.7,31.3,0.0,6.9,open_meteo,2026-12-28T21:50:01.233202+00:00,lake_tillery_weather_open_meteo_20261228_215001.json
 lake_tillery,Lake Tillery,2027-01-02,50.4,39.5,0.024,5.8,open_meteo,2026-12-28T21:50:01.233202+00:00,lake_tillery_weather_open_meteo_20261228_215001.json
 lake_tillery,Lake Tillery,2027-01-03,51.3,33.0,0.0,5.6,open_meteo,2026-12-28T21:50:01.233202+00:00,lake_tillery_weather_open_meteo_20261228_215001.json
+lake_tillery,Lake Tillery,2026-12-29,51.3,31.1,0.0,9.5,open_meteo,2026-12-29T19:25:32.351127+00:00,lake_tillery_weather_open_meteo_20261229_192532.json
+lake_tillery,Lake Tillery,2026-12-30,48.5,32.0,0.0,7.3,open_meteo,2026-12-29T19:25:32.351127+00:00,lake_tillery_weather_open_meteo_20261229_192532.json
+lake_tillery,Lake Tillery,2026-12-31,49.7,30.2,0.0,4.3,open_meteo,2026-12-29T19:25:32.351127+00:00,lake_tillery_weather_open_meteo_20261229_192532.json
+lake_tillery,Lake Tillery,2027-01-01,50.1,31.0,0.0,5.5,open_meteo,2026-12-29T19:25:32.351127+00:00,lake_tillery_weather_open_meteo_20261229_192532.json
+lake_tillery,Lake Tillery,2027-01-02,58.6,35.9,0.0,9.8,open_meteo,2026-12-29T19:25:32.351127+00:00,lake_tillery_weather_open_meteo_20261229_192532.json
+lake_tillery,Lake Tillery,2027-01-03,51.5,36.6,0.0,7.2,open_meteo,2026-12-29T19:25:32.351127+00:00,lake_tillery_weather_open_meteo_20261229_192532.json
+lake_tillery,Lake Tillery,2027-01-04,50.2,34.5,0.0,4.6,open_meteo,2026-12-29T19:25:32.351127+00:00,lake_tillery_weather_open_meteo_20261229_192532.json
